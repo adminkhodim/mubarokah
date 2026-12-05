@@ -504,7 +504,43 @@
             }, 300);
         }
 
+        const _loadedScripts = new Set();
+        function loadScriptOnDemand(src) {
+            if (_loadedScripts.has(src) || document.querySelector('script[src="' + src + '"]')) {
+                _loadedScripts.add(src);
+                return;
+            }
+            _loadedScripts.add(src);
+            var s = document.createElement('script');
+            s.src = src;
+            s.defer = true;
+            document.body.appendChild(s);
+        }
+
+        let _ibadahDataLoaded = false;
+        function ensureIbadahDataLoaded() {
+            if (_ibadahDataLoaded) return;
+            _ibadahDataLoaded = true;
+            loadScriptOnDemand('js/ibadah.js');
+            ['data-maulid-dibai.js', 'data-qasidah-burdah.js', 'data-tahlil-yasin.js'].forEach(loadScriptOnDemand);
+        }
+
         function switchTab(tabId, updateUrl = true, customUrl = null) {
+            if (tabId === 'ibadah' || tabId === 'maulid-hub' || tabId.includes('maulid') || tabId.includes('burdah') || tabId.includes('tahlil') || tabId.includes('quran')) {
+                ensureIbadahDataLoaded();
+            } else if (tabId === 'kiblat') {
+                loadScriptOnDemand('js/kiblat.js');
+            } else if (tabId === 'manaqib') {
+                loadScriptOnDemand('js/manaqib.js');
+            } else if (tabId === 'alumni') {
+                loadScriptOnDemand('js/alumni.js');
+            } else if (tabId === 'ppdb') {
+                loadScriptOnDemand('js/ppdb.js');
+            } else if (tabId === 'panduan') {
+                loadScriptOnDemand('js/panduan.js?v=1');
+            } else if (tabId === 'pengaturan' || tabId === 'login' || tabId === 'admin') {
+                loadScriptOnDemand('https://accounts.google.com/gsi/client');
+            }
             // Guard Decoupling: Jika tab admin diminta dari portal publik tanpa elemen page-admin, arahkan ke aplikasi internal /admin
             if (tabId === 'admin' && !document.getElementById('page-admin')) {
                 window.location.href = window.location.protocol === 'file:' ? 'app.html' : '/admin';

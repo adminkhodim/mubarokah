@@ -45,21 +45,25 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="application-name" content="Mubarokah App">
 
-    <!-- DNS-Prefetch & Preconnect untuk Optimasi Jaringan & Web Vitals -->
-    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
-    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
-    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <!-- Preconnect untuk Optimasi Jaringan & Web Vitals (maks 2 origin utama) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Google Fonts: Plus Jakarta Sans & Amiri untuk aksen Islami -->
-    <link
+    <!-- Google Fonts & Font Awesome (Non-Render-Blocking) -->
+    <link rel="preload" as="style"
         href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Amiri+Quran&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Amiri+Quran&display=swap">
+    </noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
 
-    <!-- Google Sign-In SDK (Async) -->
-    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <!-- Google Sign-In SDK dimuat on-demand saat dibutuhkan -->
 
     <!-- Compiled & Minified Tailwind CSS -->
     <link rel="stylesheet" href="css/styles.min.css?v=48">
@@ -429,10 +433,10 @@
     </style>
 
     <!-- Central Tenant Configuration Contract -->
-    <script src="js/app-config.js"></script>
+    <script src="js/app-config.js" defer></script>
 
     <!-- On-Demand Asset & Library Lazy Loader (Enterprise Performance) -->
-    <script src="js/lazy-loader.js"></script>
+    <script src="js/lazy-loader.js" defer></script>
 
     <!-- Schema.org JSON-LD Structured Data (Enterprise Accreditation & SEO) -->
     <script type="application/ld+json">
@@ -766,7 +770,7 @@
         class="md:hidden bg-teal-900 dark:bg-[#042020] dark:border-b dark:border-teal-500/20 text-white px-4 py-3 sticky top-0 z-50 flex justify-between items-center shadow-md">
         <!-- Logo & Nama Pesantren -->
         <div class="flex items-center cursor-pointer" onclick="switchTab('beranda'); closeMobileMenu();">
-            <img src="assets/img/header-logo.png" alt="PP. Roudlotul Mubarokah"
+            <img src="assets/img/header-logo.webp" alt="PP. Roudlotul Mubarokah" fetchpriority="high"
                 class="h-9 w-auto object-contain drop-shadow-sm">
         </div>
 
@@ -1532,9 +1536,9 @@
 
                                         <!-- Indikator Slide Dot -->
                                         <div id="profil-dots-container" class="absolute bottom-3.5 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5 bg-black/45 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/20">
-                                            <button type="button" onclick="setProfilPhoto(0)" class="h-2 rounded-full transition-all duration-300 w-6 bg-[#F47B20] shadow-sm"></button>
-                                            <button type="button" onclick="setProfilPhoto(1)" class="h-2 rounded-full transition-all duration-300 w-2 bg-white/60 hover:bg-white"></button>
-                                            <button type="button" onclick="setProfilPhoto(2)" class="h-2 rounded-full transition-all duration-300 w-2 bg-white/60 hover:bg-white"></button>
+                                            <button type="button" onclick="setProfilPhoto(0)" aria-label="Foto profil 1" class="h-2 rounded-full transition-all duration-300 w-6 bg-[#F47B20] shadow-sm"></button>
+                                            <button type="button" onclick="setProfilPhoto(1)" aria-label="Foto profil 2" class="h-2 rounded-full transition-all duration-300 w-2 bg-white/60 hover:bg-white"></button>
+                                            <button type="button" onclick="setProfilPhoto(2)" aria-label="Foto profil 3" class="h-2 rounded-full transition-all duration-300 w-2 bg-white/60 hover:bg-white"></button>
                                         </div>
 
                                         <!-- Counter Slide -->
@@ -3525,7 +3529,7 @@
                         <!-- Kolom 1: Profil Lembaga (lg:col-span-4) -->
                         <div class="space-y-4 lg:col-span-4">
                             <div class="flex items-center space-x-3 cursor-pointer" onclick="switchTab('beranda');">
-                                <img src="assets/img/header-logo.png" alt="PPTQ Roudlotul Mubarokah" class="h-12 w-auto object-contain">
+                                <img src="assets/img/header-logo.webp" alt="PPTQ Roudlotul Mubarokah" loading="lazy" decoding="async" class="h-12 w-auto object-contain">
                             </div>
                             <p class="text-xs sm:text-[13px] leading-relaxed text-emerald-200/80 max-w-sm">
                                 Pondok Pesantren Tahfidzul Qur'an Roudlotul Mubarokah adalah lembaga pendidikan Islam terpadu yang berdedikasi melahirkan generasi penghafal Al-Qur'an mutqin bersanad, berakhlak mulia, dan menguasai ilmu pengetahuan.
@@ -3604,6 +3608,7 @@
                             <!-- Map Container -->
                             <div class="relative w-full rounded-2xl overflow-hidden border border-emerald-600/40 shadow-xl bg-emerald-950/80 group">
                                 <iframe 
+                                    title="Peta Lokasi PP. Roudlotul Mubarokah"
                                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3397.6168667141087!2d110.57104217426172!3d-7.057376269159375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7091638e807f09%3A0xcd7bb1795b15498e!2sPP.%20Roudlotul%20Mubarokah%20%7C%20Ponpes%20%7C%20pprm.rimbukidul%20%7C%20pptq%20karangwen!5e1!3m2!1sid!2sid!4v1791860560193!5m2!1sid!2sid" 
                                     width="100%" 
                                     height="175" 
@@ -6469,13 +6474,20 @@
                             <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                         </a>
                     </div>
-                    <div
-                        class="relative aspect-video rounded-3xl overflow-hidden shadow-md border border-slate-200 dark:border-[#253447] bg-black">
-                        <iframe id="highlight-video-iframe" class="w-full h-full"
-                            src="https://www.youtube.com/embed/ZQZqPcAlrk0?rel=0" title="Video Dokumentasi Pesantren"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen></iframe>
+                    <div id="highlight-video-container"
+                        class="relative aspect-video rounded-3xl overflow-hidden shadow-md border border-slate-200 dark:border-[#253447] bg-black group">
+                        <img src="https://i.ytimg.com/vi/ZQZqPcAlrk0/hqdefault.jpg"
+                            alt="Thumbnail Video Dokumentasi Pesantren"
+                            loading="lazy" decoding="async"
+                            class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity">
+                        <button type="button"
+                            aria-label="Putar Video Dokumentasi Pesantren"
+                            onclick="(function(btn){var c=btn.parentElement;c.innerHTML='<iframe id=&quot;highlight-video-iframe&quot; class=&quot;w-full h-full&quot; src=&quot;https://www.youtube-nocookie.com/embed/ZQZqPcAlrk0?rel=0&autoplay=1&quot; title=&quot;Video Dokumentasi Pesantren&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; allowfullscreen></iframe>';})(this)"
+                            class="absolute inset-0 flex items-center justify-center bg-black/30 hover:bg-black/20 transition-colors cursor-pointer">
+                            <span class="w-16 h-16 rounded-full bg-red-600 text-white flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-play text-xl ml-1"></i>
+                            </span>
+                        </button>
                     </div>
                 </section>
 
@@ -11861,23 +11873,15 @@
     <!-- PWA Smart Install Controller -->
     <script src="js/pwa.js?v=6" defer></script>
 
-    <!-- Data & API Core -->
-    <script src="data-maulid-dibai.js" defer></script>
-    <script src="data-qasidah-burdah.js" defer></script>
-    <script src="data-tahlil-yasin.js" defer></script>
+    <!-- Data & API Core (data-maulid-dibai, data-qasidah-burdah, data-tahlil-yasin dimuat on-demand saat tab Ibadah dibuka) -->
     <script src="js/supabase-client.js?v=1" defer></script>
     <script src="js/api.js?v=2" defer></script>
     <script src="js/data-programs.js?v=3" defer></script>
 
     <!-- Public Logic Modules -->
     <script src="js/programs.js?v=32" defer></script>
-    <script src="js/ppdb.js" defer></script>
-    <script src="js/ibadah.js" defer></script>
-    <script src="js/kiblat.js" defer></script>
-    <script src="js/manaqib.js" defer></script>
     <script src="js/jadwal-sholat.js" defer></script>
-    <script src="js/alumni.js" defer></script>
-    <script src="js/panduan.js?v=1" defer></script>
+    <!-- Skrip fitur (ppdb, ibadah, kiblat, manaqib, alumni, panduan) dimuat on-demand saat tab dibuka -->
 
     <!-- Main Controller & Navigation -->
     <script src="js/roles.js?v=30" defer></script>
@@ -12087,7 +12091,7 @@
             </div>
             <!-- Modal Body (Image Preview with scroll) -->
             <div class="p-3 sm:p-5 max-h-[70vh] overflow-y-auto flex flex-col items-center bg-slate-950/50">
-                <img src="assets/img/brosur_ppdb_2025_2026.png" alt="Brosur Resmi PPDB PPTQ Roudlotul Mubarokah" class="rounded-xl shadow-2xl max-w-full h-auto border border-white/10">
+                <img src="assets/img/brosur_ppdb_2025_2026.webp" alt="Brosur Resmi PPDB PPTQ Roudlotul Mubarokah" loading="lazy" decoding="async" class="rounded-xl shadow-2xl max-w-full h-auto border border-white/10">
             </div>
             <!-- Modal Footer -->
             <div class="flex flex-col sm:flex-row items-center justify-between gap-3 px-5 py-3.5 border-t border-white/10 bg-slate-950/80">
