@@ -28,15 +28,15 @@ const server = http.createServer((req, res) => {
   // Routing rules matching vercel.json
   if (reqPath === '/' || reqPath === '') {
     reqPath = '/index.html';
+  } else if (reqPath === '/app' || reqPath.startsWith('/app/')) {
+    reqPath = '/app/index.html';
   } else if (
-    reqPath === '/app' ||
-    reqPath.startsWith('/app/') ||
     reqPath === '/admin' ||
     reqPath.startsWith('/admin/') ||
     reqPath === '/administrator' ||
     reqPath.startsWith('/administrator/')
   ) {
-    reqPath = '/app.html';
+    reqPath = '/admin/index.html';
   }
 
   let filePath = path.join(ROOT, reqPath);

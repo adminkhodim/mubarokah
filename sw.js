@@ -1,6 +1,6 @@
 /// <reference lib="webworker" />
 
-const CACHE_NAME = 'mubarokah-cache-v66';
+const CACHE_NAME = 'mubarokah-cache-v68';
 
 const PRECACHE_URLS = [
   '/',

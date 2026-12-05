@@ -1,0 +1,60 @@
+name: CI Pipeline - Syntax, Build & Automated Tests
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+  pull_request:
+    branches:
+      - main
+
+concurrency:
+  group: '${{ github.workflow }}-${{ github.ref }}'
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Lint, Build & Automated Tests
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [20.x]
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: 'npm'
+
+      - name: Install Node Dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: Check Code Syntax
+        run: npm run test:syntax
+
+      - name: Build CSS & Portals
+        run: npm run build
+
+      - name: Verify Build Artifacts
+        run: |
+          for f in ./css/styles.min.css ./app/index.html ./admin/index.html; do
+            if [ ! -s "$f" ]; then
+              echo "Error: $f is missing or empty after build!"
+              exit 1
+            fi
+          done
+          echo "All build artifacts verified."
+
+      - name: Execute Automated Tests
+        run: npm test

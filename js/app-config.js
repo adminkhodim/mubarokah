@@ -30,18 +30,18 @@
         // A. Tenant Identity
         tenant: Object.freeze({
             tenantId: "mubarokah",
-            institutionName: PENDING,
-            institutionShortName: PENDING,
-            institutionType: PENDING
+            institutionName: "Pondok Pesantren Roudlotul Mubarokah",
+            institutionShortName: "PPTQ Roudlotul Mubarokah",
+            institutionType: "Pondok Pesantren Tahfidz"
         }),
 
         // B. Branding
         branding: Object.freeze({
             appName: "Mubarokah App",
             shortName: "Mubarokah",
-            tagline: PENDING,
-            logo: PENDING,
-            favicon: PENDING,
+            tagline: "Membentuk Generasi Qur'ani, Cerdas & Berakhlak Mulia",
+            logo: "assets/img/splash-logo.png",
+            favicon: "assets/img/icon-192.png",
             primaryColor: "#059669",     // Tailwind emerald-600 baseline
             secondaryColor: "#0f172a",   // Slate-900 baseline
             accentColor: "#f59e0b"       // Amber-500 baseline
@@ -49,12 +49,12 @@
 
         // C. Contact Information
         contact: Object.freeze({
-            address: PENDING,
-            village: PENDING,
-            district: PENDING,
-            regency: PENDING,
-            province: PENDING,
-            postalCode: PENDING,
+            address: "Rimbukidul",
+            village: "Rejosari",
+            district: "Karangawen",
+            regency: "Demak",
+            province: "Jawa Tengah",
+            postalCode: "59566",
             phone: PENDING,
             whatsapp: PENDING,
             email: PENDING,
@@ -76,7 +76,7 @@
                 ? "/api/auth"
                 : "https://script.google.com/macros/s/AKfycbz4To49WTzqN2r3M8M3H4_YyAbeMjfTWRgxLrz6-YXuf7oFAVZZ6okh14LTIkZdMj9qGg/exec",
             appsScriptWebAppUrl: "https://script.google.com/macros/s/AKfycbz4To49WTzqN2r3M8M3H4_YyAbeMjfTWRgxLrz6-YXuf7oFAVZZ6okh14LTIkZdMj9qGg/exec",
-            appsScriptProjectId: PENDING,
+            appsScriptProjectId: "1YeVAlO95CdmoimR7Njl1pJHurBgTZmtQ8eUAjmWBpBsm-htfu3HqKc4B",
             spreadsheetId: PENDING,
             driveRootFolderId: PENDING,
             driveStudentFolderId: PENDING,

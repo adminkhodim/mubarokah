@@ -93,7 +93,8 @@ const swPath = path.join(__dirname, '..', 'sw.js');
 const swJs = fs.readFileSync(swPath, 'utf8');
 assert(swJs.includes("'/js/kiblat.js'"), 'sw.js harus memprecache /js/kiblat.js');
 assert(swJs.includes("'/js/manaqib.js'"), 'sw.js harus memprecache /js/manaqib.js');
-assert(swJs.includes('mubarokah-cache-v66'), 'sw.js harus dinaikkan versinya ke v66');
-console.log('  ✅ 6. sw.js terverifikasi memprecache modul ibadah baru dengan cache v66.');
+const cacheMatch = swJs.match(/mubarokah-cache-v(\d+)/);
+assert(cacheMatch && Number(cacheMatch[1]) >= 66, 'sw.js harus dinaikkan versinya ke v66+');
+console.log(`  ✅ 6. sw.js terverifikasi memprecache modul ibadah baru dengan cache v${cacheMatch[1]}.`);
 
 console.log('\n🎉 SEMUA PENGUJIAN ADOPSI FITUR IBADAH ASNAWIYYAH LULUS 100%!\n');

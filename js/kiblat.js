@@ -510,3 +510,4 @@ function openKompasKiblatPage() {
 window.MubarokahKiblat = MubarokahKiblat;
 window.ASNKiblat = MubarokahKiblat; // Kompatibilitas alias
 window.openKompasKiblatPage = openKompasKiblatPage;
+

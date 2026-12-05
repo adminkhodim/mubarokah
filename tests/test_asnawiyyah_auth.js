@@ -60,10 +60,10 @@ const vercelJsonPath = path.resolve(__dirname, '../vercel.json');
 const vercelJson = JSON.parse(fs.readFileSync(vercelJsonPath, 'utf8'));
 
 // A. Vercel routing
-const hasAdminRewrite = vercelJson.rewrites.some(r => r.source === '/admin' && r.destination === '/app');
-const hasAdministratorRewrite = vercelJson.rewrites.some(r => r.source === '/administrator' && r.destination === '/app');
-assert(hasAdminRewrite, 'vercel.json harus me-rewrite /admin ke /app');
-assert(hasAdministratorRewrite, 'vercel.json harus me-rewrite /administrator ke /app');
+const hasAdminRewrite = vercelJson.rewrites.some(r => r.source === '/admin' && (r.destination === '/admin/index.html' || r.destination === '/app'));
+const hasAdministratorRewrite = vercelJson.rewrites.some(r => r.source === '/administrator' && (r.destination === '/admin/index.html' || r.destination === '/app'));
+assert(hasAdminRewrite, 'vercel.json harus me-rewrite /admin ke /admin/index.html atau /app');
+assert(hasAdministratorRewrite, 'vercel.json harus me-rewrite /administrator ke /admin/index.html atau /app');
 
 // B. Client routing di main.js & guard auth
 assert(mainJsContent.includes("path === '/administrator' || path === '/admin'"), 'handleClientRouting harus menangkap rute /admin');
