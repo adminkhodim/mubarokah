@@ -7291,3 +7291,39 @@
             window.deleteAdminAlumni = deleteAdminAlumni;
             window.exportAdminAlumniCSV = exportAdminAlumniCSV;
         }
+
+// ==================== MANAJEMEN FOTO FASILITAS PESANTREN ====================
+async function uploadFasilitasFoto(event, slot) {
+    const file = event && event.target && event.target.files ? event.target.files[0] : null;
+    if (!file) return;
+    const statusEl = document.getElementById('admin-fasilitas-status-' + slot);
+    const previewEl = document.getElementById('admin-fasilitas-preview-' + slot);
+    if (statusEl) statusEl.innerText = 'Mengunggah...';
+    try {
+        const reader = new FileReader();
+        const fileData = await new Promise((resolve, reject) => {
+            reader.onload = () => resolve(reader.result);
+            reader.onerror = reject;
+            reader.readAsDataURL(file);
+        });
+        const token = typeof getAdminToken === 'function' ? getAdminToken() : (localStorage.getItem('adminToken') || '');
+        const response = await apiPost('uploadMedia', { token, file: fileData });
+        const uploadedUrl = response.url || response.fileUrl || (response.data && response.data.url);
+        if (!uploadedUrl) throw new Error('Server tidak mengembalikan URL gambar.');
+        if (previewEl) previewEl.src = uploadedUrl;
+        if (statusEl) statusEl.innerText = 'Tersimpan';
+        const saved = JSON.parse(localStorage.getItem('mubarokah_fasilitas_photos') || '{}');
+        saved[String(slot)] = uploadedUrl;
+        localStorage.setItem('mubarokah_fasilitas_photos', JSON.stringify(saved));
+        try {
+            await apiPost('saveSettings', { token, key: 'fasilitas_photos', value: JSON.stringify(saved) });
+        } catch (syncErr) {
+            console.warn('Sinkronisasi backend fasilitas_photos dilewati:', syncErr);
+        }
+        if (typeof showToast === 'function') showToast('Foto fasilitas berhasil diperbarui!', 'success');
+    } catch (err) {
+        if (statusEl) statusEl.innerText = 'Gagal upload';
+        if (typeof showToast === 'function') showToast('Gagal upload foto fasilitas: ' + (err.message || err), 'error');
+    }
+}
+window.uploadFasilitasFoto = uploadFasilitasFoto;

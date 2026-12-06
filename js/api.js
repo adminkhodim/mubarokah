@@ -1,4 +1,4 @@
-        // ==================== API ADAPTER LAYER ====================
+﻿        // ==================== API ADAPTER LAYER ====================
         // Seluruh komunikasi backend melewati adapter ini, mengacu pada APP_CONFIG.
         const WEB_APP_URL = (typeof APP_CONFIG !== 'undefined' && APP_CONFIG.infrastructure && 
             ((APP_CONFIG.infrastructure.apiBaseUrl && APP_CONFIG.infrastructure.apiBaseUrl !== '__MUBAROKAH_CONFIG_PENDING__') ? APP_CONFIG.infrastructure.apiBaseUrl :
@@ -324,7 +324,7 @@
             {
                 id: "BAN_1",
                 nama: "Penerimaan Santri Baru TA 2026/2027",
-                gambar: "https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=1200&auto=format&fit=crop",
+                gambar: "assets/img/hero-santri.webp",
                 tipeAksi: "tab",
                 targetAksi: "ppdb",
                 urutan: 1,
@@ -333,7 +333,7 @@
             {
                 id: "BAN_2",
                 nama: "Dokumentasi Sema'an Rutin Bil-Ghaib",
-                gambar: "https://images.unsplash.com/photo-1584286595398-a59f21d313f5?q=80&w=1200&auto=format&fit=crop",
+                gambar: "assets/img/hero-santri.webp",
                 tipeAksi: "tab",
                 targetAksi: "kabar",
                 urutan: 2,
@@ -342,7 +342,7 @@
             {
                 id: "BAN_3",
                 nama: "Program Unggulan Tahfidz & Kepesantrenan",
-                gambar: "https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=1200&auto=format&fit=crop",
+                gambar: "assets/img/hero-santri.webp",
                 tipeAksi: "tab",
                 targetAksi: "program-pilihan",
                 urutan: 3,
@@ -356,7 +356,7 @@
                 judul: "Halaqah Hafalan Al-Qur'an Santri",
                 kategori: "Kegiatan Santri",
                 keterangan: "Sima'an rutin bakda Subuh di Masjid Utama",
-                gambar: "https://images.unsplash.com/photo-1585036156171-384164a8c675?q=80&w=800&auto=format&fit=crop",
+                gambar: "assets/img/hero-santri.webp",
                 status: "Aktif",
                 timestamp: "2026-03-01T05:30:00.000Z"
             },
@@ -365,7 +365,7 @@
                 judul: "Peringatan Hari Santri Nasional",
                 kategori: "Event Utama",
                 keterangan: "Apel akbar dan pawai santri pondok",
-                gambar: "https://images.unsplash.com/photo-1564769625905-50e93615e769?q=80&w=800&auto=format&fit=crop",
+                gambar: "assets/img/hero-santri.webp",
                 status: "Aktif",
                 timestamp: "2026-03-05T08:00:00.000Z"
             },
@@ -374,7 +374,7 @@
                 judul: "Gedung Asrama & Perpustakaan Digital",
                 kategori: "Fasilitas Kampus",
                 keterangan: "Kawasan belajar terpadu santri",
-                gambar: "https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?q=80&w=800&auto=format&fit=crop",
+                gambar: "assets/img/hero-santri.webp",
                 status: "Aktif",
                 timestamp: "2026-03-10T10:00:00.000Z"
             },
@@ -383,7 +383,7 @@
                 judul: "Juara Umum Musabaqah Hifdzil Qur'an",
                 kategori: "Prestasi",
                 keterangan: "Penghargaan tingkat kabupaten",
-                gambar: "https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=800&auto=format&fit=crop",
+                gambar: "assets/img/hero-santri.webp",
                 status: "Aktif",
                 timestamp: "2026-03-15T14:00:00.000Z"
             }

@@ -1,4 +1,4 @@
-        // ==================== RUNTIME PROGRAM DATA SOURCE & STATE MANAGEMENT ====================
+﻿        // ==================== RUNTIME PROGRAM DATA SOURCE & STATE MANAGEMENT ====================
         let RUNTIME_PROGRAM_DATA = [];
         let programRuntimeState = {
             status: "idle", // "idle" | "loading" | "ready" | "empty" | "error"
@@ -232,7 +232,7 @@
                     prog.id === 'tahfidz-anak' ? 'fa-book-quran' :
                     prog.id === 'reguler-putra-putri' ? 'fa-book-open-reader' : 'fa-user-graduate'
                 );
-                const fallbackImg = 'https://images.unsplash.com/photo-1585036156171-384164a8c675?q=80&w=800&auto=format&fit=crop';
+                const fallbackImg = 'assets/img/hero-santri.webp';
                 const imgSrc = prog.image || fallbackImg;
 
                 if (isPrimary) {

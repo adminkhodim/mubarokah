@@ -1,4 +1,4 @@
-        // ==================== MOBILE SPLASH LOGIC ====================
+﻿        // ==================== MOBILE SPLASH LOGIC ====================
         let isSplashDismissed = false;
         function initMobileSplash() {
             if (isSplashDismissed) return;
@@ -1014,7 +1014,7 @@
                 card.className = "bg-slate-50 dark:bg-[#15202d] hover:bg-emerald-50/50 dark:hover:bg-[#1c2836] p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-brand-100 dark:hover:border-emerald-500/40 flex flex-col gap-3 cursor-pointer group transition duration-200";
                 card.onclick = () => bacaBerita(news.news_id || news.slug);
 
-                const defaultNewsImage = "https://images.unsplash.com/photo-1585036156171-384164a8c675?q=80&w=600&auto=format&fit=crop";
+                const defaultNewsImage = "assets/img/hero-santri.webp";
                 const imgSource = (news.gambar && String(news.gambar).trim()) ? news.gambar : defaultNewsImage;
                 const imgHtml = `<img src="${imgSource}" alt="${escapeHtml(news.judul)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" onerror="this.onerror=null;this.src='${defaultNewsImage}';">`;
 
@@ -1049,7 +1049,7 @@
             const containerMobile = document.getElementById('headline-news-container');
             const containerDesktop = document.getElementById('headline-news-container-desktop');
             const topHeadline = newsArray.slice(0, 3);
-            const defaultThumb = "https://images.unsplash.com/photo-1585036156171-384164a8c675?q=80&w=400&auto=format&fit=crop";
+            const defaultThumb = "assets/img/hero-santri.webp";
 
             // Mobile Render (bisa untuk beranda-mobile-landing dan beranda-mobile-app)
             const mobileContainers = [
@@ -2759,3 +2759,18 @@
         window.prevProfilPhoto = prevProfilPhoto;
         window.nextProfilPhoto = nextProfilPhoto;
 
+
+// Sinkronisasi foto fasilitas kustom jika tersedia di localStorage
+document.addEventListener('DOMContentLoaded', function () {
+    try {
+        var saved = JSON.parse(localStorage.getItem('mubarokah_fasilitas_photos') || '{}');
+        [3, 4].forEach(function (slot) {
+            if (saved[String(slot)]) {
+                var pubImg = document.getElementById('fasilitas-img-' + slot);
+                if (pubImg) pubImg.src = saved[String(slot)];
+                var admImg = document.getElementById('admin-fasilitas-preview-' + slot);
+                if (admImg) admImg.src = saved[String(slot)];
+            }
+        });
+    } catch (e) { }
+});

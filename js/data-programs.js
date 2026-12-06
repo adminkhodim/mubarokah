@@ -1,4 +1,4 @@
-// ==================== PROGRAM DATA SOURCE (CANONICAL v2.0 - SYNCED WITH OFFICIAL DB) ====================
+﻿// ==================== PROGRAM DATA SOURCE (CANONICAL v2.0 - SYNCED WITH OFFICIAL DB) ====================
 const PROGRAM_DATA = [
     {
         "id": "ma-tahfidz",
@@ -52,13 +52,13 @@ const PROGRAM_DATA = [
             "gallery": [
                 {
                     "sliderId": "galeri-ma-tahfidz-1",
-                    "image": "https://images.unsplash.com/photo-1585036156171-384164a8c675?q=80&w=1200&auto=format&fit=crop",
+                    "image": "assets/img/hero-santri.webp",
                     "caption": "Kegiatan Belajar SD Islam Unggulan Asnawiyyah"
                 }
             ],
             "prosedur": {
                 "items": [],
-                "image": "https://images.unsplash.com/photo-1585036156171-384164a8c675?q=80&w=800&auto=format&fit=crop",
+                "image": "assets/img/hero-santri.webp",
                 "imageAlt": "Prosedur PPDB"
             },
             "persyaratan": [
@@ -296,17 +296,17 @@ const PROGRAM_DATA = [
             "gallery": [
                 {
                     "sliderId": "galeri-reguler-putra-putri-1",
-                    "image": "https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=800&auto=format&fit=crop",
+                    "image": "assets/img/hero-santri.webp",
                     "caption": "Halaqah Tahfidz Pagi di Masjid Utama"
                 },
                 {
                     "sliderId": "galeri-reguler-putra-putri-2",
-                    "image": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?q=80&w=800&auto=format&fit=crop",
+                    "image": "assets/img/hero-santri.webp",
                     "caption": "Kajian Kitab Kuning Bersama Pengasuh"
                 },
                 {
                     "sliderId": "galeri-reguler-putra-putri-3",
-                    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop",
+                    "image": "assets/img/hero-santri.webp",
                     "caption": "Kegiatan Rihlah & Olahraga Sunnah"
                 }
             ],
@@ -317,7 +317,7 @@ const PROGRAM_DATA = [
                     "Wawancara Komitmen: Wawancara komitmen menghafal dan menaati tata tertib pesantren.",
                     "Daftar Ulang: Penyelesaian administrasi dan orientasi kehidupan asrama."
                 ],
-                "image": "https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=800&auto=format&fit=crop",
+                "image": "assets/img/hero-santri.webp",
                 "imageAlt": "Prosedur PPDB"
             },
             "persyaratan": [
@@ -428,7 +428,7 @@ const PROGRAM_DATA = [
             "gallery": [
                 {
                     "sliderId": "galeri-dewasa-putri-1",
-                    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop",
+                    "image": "assets/img/hero-santri.webp",
                     "caption": "Halaqah Setoran Putri Bersama Ustadzah"
                 },
                 {
@@ -438,7 +438,7 @@ const PROGRAM_DATA = [
                 },
                 {
                     "sliderId": "galeri-dewasa-putri-3",
-                    "image": "https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=800&auto=format&fit=crop",
+                    "image": "assets/img/hero-santri.webp",
                     "caption": "Taman Asrama Putri yang Asri"
                 }
             ],
