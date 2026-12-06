@@ -239,6 +239,14 @@
 
 <body
     class="is-app-mode is-pwa-standalone bg-slate-50 text-slate-800 dark:bg-[#0b131e] dark:text-slate-100 antialiased min-h-screen flex flex-col font-sans transition-colors duration-200">
+    <script>
+        (function () {
+            var p = window.location.pathname;
+            if (p === '/admin' || p.indexOf('/admin/') === 0 || p === '/administrator' || p.indexOf('/administrator/') === 0) {
+                document.body.classList.add('is-admin-view');
+            }
+        })();
+    </script>
 
     <!-- ==================== MOBILE SPLASH SCREEN (LOGO OPENING) ==================== -->
     <div id="mobile-splash-screen"
