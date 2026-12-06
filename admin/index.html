@@ -266,7 +266,8 @@
         (function () {
             var splash = document.getElementById('mobile-splash-screen');
             if (!splash) return;
-            if (window.innerWidth >= 768) {
+            var isPwaStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+            if (document.body.classList.contains('is-admin-view') || window.innerWidth >= 768 || !isPwaStandalone) {
                 splash.style.display = 'none';
                 return;
             }

@@ -9,12 +9,12 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
-const SOURCE_HTML = path.join(ROOT_DIR, 'app.html');
-const APP_DIR = path.join(ROOT_DIR, 'app');
 const ADMIN_DIR = path.join(ROOT_DIR, 'admin');
+const APP_DIR = path.join(ROOT_DIR, 'app');
+const SOURCE_HTML = path.join(ADMIN_DIR, 'index.html');
 
 if (!fs.existsSync(SOURCE_HTML)) {
-  console.error('❌ app.html tidak ditemukan.');
+  console.error('❌ admin/index.html tidak ditemukan.');
   process.exit(1);
 }
 
