@@ -1189,7 +1189,9 @@
                                 <div class="relative aspect-[16/10] w-full overflow-hidden cursor-pointer" id="hero-card-main-container">
                                     <img id="hero-main-photo-preview"
                                         referrerpolicy="no-referrer"
-                                        src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790920911/byr3zh2wjn2i69gh9pae.jpg"
+                                        fetchpriority="high"
+                                        decoding="async"
+                                        src="https://res.cloudinary.com/wnfvwyak/image/upload/f_auto,q_auto,w_800/v1790920911/byr3zh2wjn2i69gh9pae.jpg"
                                         alt="Santri Halaqah Tahfidzul Qur'an"
                                         style="width: 100%; height: 100%; object-fit: cover; transition: opacity 0.35s ease, transform 0.5s ease;"
                                         class="group-hover:scale-105 transition-transform duration-500">
@@ -1219,17 +1221,17 @@
                                 <button type="button" onclick="setHeroPhoto(0)"
                                     id="hero-thumb-0"
                                     class="relative w-20 sm:w-24 aspect-[16/10] rounded-xl overflow-hidden cursor-pointer transition-all duration-300 ring-2 ring-white ring-offset-2 ring-offset-[#022c22] scale-105 shadow-xl opacity-100">
-                                    <img src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790920911/byr3zh2wjn2i69gh9pae.jpg" class="w-full h-full object-cover" alt="Halaqah Qur'an">
+                                    <img src="https://res.cloudinary.com/wnfvwyak/image/upload/f_auto,q_auto,w_240/v1790920911/byr3zh2wjn2i69gh9pae.jpg" loading="lazy" decoding="async" class="w-full h-full object-cover" alt="Halaqah Qur'an">
                                 </button>
                                 <button type="button" onclick="setHeroPhoto(1)"
                                     id="hero-thumb-1"
                                     class="relative w-20 sm:w-24 aspect-[16/10] rounded-xl overflow-hidden cursor-pointer transition-all duration-300 opacity-55 hover:opacity-90 border border-white/30">
-                                    <img src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790918867/cxzwtkmktykpr69bfgod.jpg" class="w-full h-full object-cover" alt="Gedung & Masjid">
+                                    <img src="https://res.cloudinary.com/wnfvwyak/image/upload/f_auto,q_auto,w_240/v1790918867/cxzwtkmktykpr69bfgod.jpg" loading="lazy" decoding="async" class="w-full h-full object-cover" alt="Gedung & Masjid">
                                 </button>
                                 <button type="button" onclick="setHeroPhoto(2)"
                                     id="hero-thumb-2"
                                     class="relative w-20 sm:w-24 aspect-[16/10] rounded-xl overflow-hidden cursor-pointer transition-all duration-300 opacity-55 hover:opacity-90 border border-white/30">
-                                    <img src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790918503/rqytgghfzti7rflurav6.jpg" class="w-full h-full object-cover" alt="Asrama Santri">
+                                    <img src="https://res.cloudinary.com/wnfvwyak/image/upload/f_auto,q_auto,w_240/v1790918503/rqytgghfzti7rflurav6.jpg" loading="lazy" decoding="async" class="w-full h-full object-cover" alt="Asrama Santri">
                                 </button>
                             </div>
                         </div>
@@ -1428,7 +1430,7 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                         <div class="lg:col-span-4 flex justify-center">
                             <div class="relative w-56 h-56 sm:w-64 sm:h-64 rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-emerald-950 ring-4 ring-white/20 group">
-                                <img src="assets/img/pengasuh_fuadah.jpg" 
+                                <img loading="lazy" decoding="async" src="assets/img/pengasuh_fuadah.jpg" 
                                      alt="Nyai Hj. Nasichatul Fuadah, AH. - Pendiri &amp; Pengasuh PPTQ Roudlotul Mubarokah Demak" 
                                      class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105">
                                 <div class="absolute bottom-3 inset-x-3 bg-black/70 backdrop-blur-md py-1.5 px-3 rounded-xl text-center text-xs font-bold text-amber-300 border border-white/30 shadow-md">
@@ -1467,7 +1469,7 @@
                             <div class="relative rounded-3xl overflow-hidden shadow-[0_20px_40px_-15px_rgba(2,44,34,0.18)] border-4 border-white dark:border-slate-800 group bg-slate-900">
                                 <div class="relative aspect-[4/3] w-full overflow-hidden flex items-center justify-center">
                                     <div class="relative w-full h-full">
-                                        <img id="profil-slide-img" src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790918867/cxzwtkmktykpr69bfgod.jpg" alt="Gedung & Kompleks Pesantren" class="object-cover object-center w-full h-full transition-all duration-700">
+                                        <img loading="lazy" decoding="async" id="profil-slide-img" src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790918867/cxzwtkmktykpr69bfgod.jpg" alt="Gedung & Kompleks Pesantren" class="object-cover object-center w-full h-full transition-all duration-700">
                                         <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/55 via-black/15 to-transparent pointer-events-none"></div>
                                         
                                         <!-- Tombol Navigasi Foto -->
@@ -1619,7 +1621,7 @@
                         <div onclick="switchTab('ma-tahfidz')" class="group relative rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer transition-all duration-300 hover-lift bg-[#022c22] text-white shadow-[0_12px_30px_rgba(2,44,34,0.28)] ring-2 ring-emerald-600/30">
                             <!-- Foto Program -->
                             <div class="relative h-44 sm:h-48 w-full overflow-hidden bg-slate-900">
-                                <img src="https://lh3.googleusercontent.com/d/1y7pB1cPvSRd9DJ2B7p5zHN2CZ_UhH-S2" alt="MA Tahfidz"
+                                <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1y7pB1cPvSRd9DJ2B7p5zHN2CZ_UhH-S2" alt="MA Tahfidz"
                                     referrerpolicy="no-referrer"
                                     onerror="this.onerror=null; this.src='assets/img/hero-santri.webp';"
                                     class="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-500">
@@ -1653,7 +1655,7 @@
                         <div onclick="switchTab('tahfidz-anak')" class="group relative rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer transition-all duration-300 hover-lift bg-white dark:bg-[#15202d] text-slate-800 dark:text-slate-100 border border-slate-200/90 dark:border-[#253447] shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:border-emerald-300 dark:hover:border-emerald-500/50 hover:shadow-[0_12px_28px_rgba(2,44,34,0.1)]">
                             <!-- Foto Program -->
                             <div class="relative h-44 sm:h-48 w-full overflow-hidden bg-slate-900">
-                                <img src="https://lh3.googleusercontent.com/d/1hur-4m0AooKRUqJwwKKBXkaJ8LktC4i6" alt="Pesantren Tahfidz Anak"
+                                <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1hur-4m0AooKRUqJwwKKBXkaJ8LktC4i6" alt="Pesantren Tahfidz Anak"
                                     referrerpolicy="no-referrer"
                                     onerror="this.onerror=null; this.src='assets/img/hero-santri.webp';"
                                     class="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-500">
@@ -1687,7 +1689,7 @@
                         <div onclick="switchTab('reguler-putra-putri')" class="group relative rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer transition-all duration-300 hover-lift bg-white dark:bg-[#15202d] text-slate-800 dark:text-slate-100 border border-slate-200/90 dark:border-[#253447] shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:border-emerald-300 dark:hover:border-emerald-500/50 hover:shadow-[0_12px_28px_rgba(2,44,34,0.1)]">
                             <!-- Foto Program -->
                             <div class="relative h-44 sm:h-48 w-full overflow-hidden bg-slate-900">
-                                <img src="https://lh3.googleusercontent.com/d/1027DIX4V3hF2fuK2V5Sfk7i7nPpBOUNL" alt="Pesantren Reguler Putra Putri"
+                                <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1027DIX4V3hF2fuK2V5Sfk7i7nPpBOUNL" alt="Pesantren Reguler Putra Putri"
                                     referrerpolicy="no-referrer"
                                     onerror="this.onerror=null; this.src='assets/img/hero-santri.webp';"
                                     class="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-500">
@@ -1721,7 +1723,7 @@
                         <div onclick="switchTab('tahfidz-dewasa')" class="group relative rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer transition-all duration-300 hover-lift bg-white dark:bg-[#15202d] text-slate-800 dark:text-slate-100 border border-slate-200/90 dark:border-[#253447] shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:border-emerald-300 dark:hover:border-emerald-500/50 hover:shadow-[0_12px_28px_rgba(2,44,34,0.1)]">
                             <!-- Foto Program -->
                             <div class="relative h-44 sm:h-48 w-full overflow-hidden bg-slate-900">
-                                <img src="https://lh3.googleusercontent.com/d/1BU9wUZdtI3eCG4fzchEWiJefR4O2gtbh" alt="Pesantren Tahfidz Dewasa"
+                                <img loading="lazy" decoding="async" src="https://lh3.googleusercontent.com/d/1BU9wUZdtI3eCG4fzchEWiJefR4O2gtbh" alt="Pesantren Tahfidz Dewasa"
                                     referrerpolicy="no-referrer"
                                     onerror="this.onerror=null; this.src='assets/img/hero-santri.webp';"
                                     class="w-full h-full object-cover object-center group-hover:scale-108 transition-transform duration-500">
@@ -1958,7 +1960,7 @@
                                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3">
                                                 <!-- Profil 1: Ibu Nyai Hj. Nasichatul Fuadah, AH. -->
                                                 <div class="flex items-center gap-3 p-2.5 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/40 transition">
-                                                    <img src="assets/img/pembimbing_fuadah.jpg" alt="Ibu Nyai Hj. Nasichatul Fuadah, AH." class="w-12 h-12 rounded-full object-cover border-2 border-amber-400 shrink-0 shadow-sm block">
+                                                    <img loading="lazy" decoding="async" src="assets/img/pembimbing_fuadah.jpg" alt="Ibu Nyai Hj. Nasichatul Fuadah, AH." class="w-12 h-12 rounded-full object-cover border-2 border-amber-400 shrink-0 shadow-sm block">
                                                     <div class="min-w-0">
                                                         <h4 class="text-xs font-bold text-white truncate">Ibu Nyai Hj. Nasichatul Fuadah, AH.</h4>
                                                         <p class="text-[10px] text-amber-200/90 font-medium truncate">Pengasuh &amp; Pembimbing Tahfidz</p>
@@ -1968,7 +1970,7 @@
 
                                                 <!-- Profil 2: Umi Robiatul Awaliyah, AH. -->
                                                 <div class="flex items-center gap-3 p-2.5 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/40 transition">
-                                                    <img src="assets/img/pembimbing_robiah.jpg" alt="Umi Robiatul Awaliyah, AH." class="w-12 h-12 rounded-full object-cover border-2 border-amber-400 shrink-0 shadow-sm block">
+                                                    <img loading="lazy" decoding="async" src="assets/img/pembimbing_robiah.jpg" alt="Umi Robiatul Awaliyah, AH." class="w-12 h-12 rounded-full object-cover border-2 border-amber-400 shrink-0 shadow-sm block">
                                                     <div class="min-w-0">
                                                         <h4 class="text-xs font-bold text-white truncate">Umi Robiatul Awaliyah, AH.</h4>
                                                         <p class="text-[10px] text-amber-200/90 font-medium truncate">Pengasuh &amp; Pembimbing Tahfidz</p>
@@ -2032,7 +2034,7 @@
                                         <!-- App Header -->
                                         <div class="flex items-center justify-between border-b border-slate-800/80 pb-2">
                                             <div class="flex items-center gap-2">
-                                                <img src="assets/img/splash-logo.png" alt="Mubarokah" class="w-5 h-5 object-contain">
+                                                <img loading="lazy" decoding="async" src="assets/img/splash-logo.png" alt="Mubarokah" class="w-5 h-5 object-contain">
                                                 <span class="font-bold text-[11px] text-emerald-400">Portal Wali Santri</span>
                                             </div>
                                             <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400 text-[9px] font-semibold">
@@ -2352,7 +2354,7 @@
                         <div class="group cursor-pointer bg-white dark:bg-[#15202d] rounded-3xl overflow-hidden border border-slate-200/90 dark:border-[#253447] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
                             <div>
                                 <div class="relative aspect-[16/11] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
-                                    <img alt="Masjid Jami' Pesantren" class="object-cover w-full h-full group-hover:scale-108 transition-transform duration-500 ease-out" src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790918867/cxzwtkmktykpr69bfgod.jpg">
+                                    <img loading="lazy" decoding="async" alt="Masjid Jami' Pesantren" class="object-cover w-full h-full group-hover:scale-108 transition-transform duration-500 ease-out" src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790918867/cxzwtkmktykpr69bfgod.jpg">
                                     <div class="absolute top-3.5 left-3.5">
                                         <span class="px-3 py-1 rounded-full bg-[#022c22]/90 backdrop-blur-md text-white text-[11px] font-bold shadow-md uppercase tracking-wider">Pusat Ibadah</span>
                                     </div>
@@ -2382,7 +2384,7 @@
                         <div class="group cursor-pointer bg-white dark:bg-[#15202d] rounded-3xl overflow-hidden border border-slate-200/90 dark:border-[#253447] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
                             <div>
                                 <div class="relative aspect-[16/11] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
-                                    <img alt="Asrama Santri Terpadu" class="object-cover w-full h-full group-hover:scale-108 transition-transform duration-500 ease-out" src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790918503/rqytgghfzti7rflurav6.jpg">
+                                    <img loading="lazy" decoding="async" alt="Asrama Santri Terpadu" class="object-cover w-full h-full group-hover:scale-108 transition-transform duration-500 ease-out" src="https://res.cloudinary.com/wnfvwyak/image/upload/v1790918503/rqytgghfzti7rflurav6.jpg">
                                     <div class="absolute top-3.5 left-3.5">
                                         <span class="px-3 py-1 rounded-full bg-[#022c22]/90 backdrop-blur-md text-white text-[11px] font-bold shadow-md uppercase tracking-wider">Hunian & Asrama</span>
                                     </div>
@@ -3551,19 +3553,16 @@
                                 </a>
                             </div>
 
-                            <!-- Map Container -->
-                            <div class="relative w-full rounded-2xl overflow-hidden border border-emerald-600/40 shadow-xl bg-emerald-950/80 group">
-                                <iframe 
-                                    title="Peta Lokasi PP. Roudlotul Mubarokah"
-                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3397.6168667141087!2d110.57104217426172!3d-7.057376269159375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7091638e807f09%3A0xcd7bb1795b15498e!2sPP.%20Roudlotul%20Mubarokah%20%7C%20Ponpes%20%7C%20pprm.rimbukidul%20%7C%20pptq%20karangwen!5e1!3m2!1sid!2sid!4v1791860560193!5m2!1sid!2sid" 
-                                    width="100%" 
-                                    height="175" 
-                                    style="border:0;" 
-                                    allowfullscreen="" 
-                                    loading="lazy" 
-                                    referrerpolicy="strict-origin-when-cross-origin"
-                                    class="w-full h-[175px] block">
-                                </iframe>
+                            <!-- Map Container (Google Maps Facade untuk Performa) -->
+                            <div id="footer-map-container" class="relative w-full h-[175px] rounded-2xl overflow-hidden border border-emerald-600/40 shadow-xl bg-emerald-950/90 flex flex-col items-center justify-center text-center p-4 group">
+                                <i class="fa-solid fa-map-location-dot text-3xl text-amber-400 mb-2"></i>
+                                <p class="text-xs font-bold text-white mb-2">Lokasi PPTQ Roudlotul Mubarokah</p>
+                                <button type="button"
+                                    aria-label="Tampilkan Peta Interaktif Google Maps"
+                                    onclick="var c=this.parentElement;c.innerHTML='<iframe title=&quot;Peta Lokasi PP. Roudlotul Mubarokah&quot; src=&quot;https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3397.6168667141087!2d110.57104217426172!3d-7.057376269159375!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7091638e807f09%3A0xcd7bb1795b15498e!2sPP.%20Roudlotul%20Mubarokah%20%7C%20Ponpes%20%7C%20pprm.rimbukidul%20%7C%20pptq%20karangwen!5e1!3m2!1sid!2sid!4v1791860560193!5m2!1sid!2sid&quot; width=&quot;100%&quot; height=&quot;175&quot; style=&quot;border:0;&quot; allowfullscreen=&quot;&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; class=&quot;w-full h-[175px] block&quot;></iframe>';"
+                                    class="px-3.5 py-1.5 rounded-full bg-teal-600 hover:bg-teal-500 text-white text-[11px] font-bold shadow-md transition cursor-pointer">
+                                    <i class="fa-solid fa-location-dot mr-1"></i> Tampilkan Peta
+                                </button>
                                 <!-- Floating Quick Pin Badge -->
                                 <div class="absolute bottom-2 left-2 right-2 px-2.5 py-1.5 rounded-lg bg-[#022c22]/90 backdrop-blur-md border border-emerald-600/30 flex items-center justify-between text-[10px] text-emerald-200">
                                     <span class="truncate font-semibold text-white">PP. Roudlotul Mubarokah</span>
@@ -4511,7 +4510,7 @@
                                 <div class="relative shrink-0 group">
                                     <div
                                         class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-slate-950 flex items-center justify-center text-2xl font-black shadow-md shrink-0 border border-amber-300/40 overflow-hidden relative">
-                                        <img id="pengasuh-avatar-img"
+                                        <img loading="lazy" decoding="async" id="pengasuh-avatar-img"
                                             class="hidden w-full h-full object-cover rounded-2xl" alt="Foto Pengasuh"
                                             src="" />
                                         <i id="pengasuh-avatar-icon" class="fa-solid fa-kaaba"></i>
@@ -4585,7 +4584,7 @@
                                 <div class="relative shrink-0 group">
                                     <div
                                         class="w-14 h-14 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-xl font-bold shadow-sm overflow-hidden relative">
-                                        <img id="parent-avatar-img"
+                                        <img loading="lazy" decoding="async" id="parent-avatar-img"
                                             class="hidden w-full h-full object-cover rounded-2xl" alt="Foto Wali Santri"
                                             src="" />
                                         <i id="parent-avatar-icon" class="fa-solid fa-people-roof"></i>
@@ -4688,7 +4687,7 @@
                                 <div class="relative shrink-0 group">
                                     <div
                                         class="w-14 h-14 rounded-2xl bg-white/10 backdrop-blur border border-white/20 text-white flex items-center justify-center text-xl font-bold shrink-0 overflow-hidden relative">
-                                        <img id="admin-avatar-img" class="hidden w-full h-full object-cover rounded-2xl"
+                                        <img loading="lazy" decoding="async" id="admin-avatar-img" class="hidden w-full h-full object-cover rounded-2xl"
                                             alt="Foto Admin" src="" />
                                         <i id="admin-avatar-icon"
                                             class="fa-solid fa-shield-halved text-emerald-400"></i>
@@ -5910,7 +5909,7 @@
                         class="bg-slate-50 dark:bg-[#1c2836] p-4 md:p-5 rounded-3xl border border-slate-100 dark:border-[#253447] flex flex-col md:flex-row gap-4 items-center">
                         <div
                             class="w-full md:w-48 h-36 rounded-2xl overflow-hidden shrink-0 border border-slate-200 dark:border-[#253447]">
-                            <img src="assets/img/hero-santri.webp"
+                            <img loading="lazy" decoding="async" src="assets/img/hero-santri.webp"
                                 alt="Teater SEMUT" class="w-full h-full object-cover">
                         </div>
                         <div class="space-y-1.5 w-full">
@@ -5936,7 +5935,7 @@
                         class="bg-slate-50 dark:bg-[#1c2836] p-4 md:p-5 rounded-3xl border border-slate-100 dark:border-[#253447] flex flex-col md:flex-row-reverse gap-4 items-center">
                         <div
                             class="w-full md:w-48 h-36 rounded-2xl overflow-hidden shrink-0 border border-slate-200 dark:border-[#253447]">
-                            <img src="assets/img/hero-santri.webp"
+                            <img loading="lazy" decoding="async" src="assets/img/hero-santri.webp"
                                 alt="Mading EL-Fata" class="w-full h-full object-cover">
                         </div>
                         <div class="space-y-1.5 w-full">
@@ -5962,7 +5961,7 @@
                         class="bg-slate-50 dark:bg-[#1c2836] p-4 md:p-5 rounded-3xl border border-slate-100 dark:border-[#253447] flex flex-col md:flex-row gap-4 items-center">
                         <div
                             class="w-full md:w-48 h-36 rounded-2xl overflow-hidden shrink-0 border border-slate-200 dark:border-[#253447]">
-                            <img src="assets/img/hero-santri.webp"
+                            <img loading="lazy" decoding="async" src="assets/img/hero-santri.webp"
                                 alt="Perpustakaan Bait Al-Hikmah" class="w-full h-full object-cover">
                         </div>
                         <div class="space-y-1.5 w-full">
@@ -5988,7 +5987,7 @@
                         class="bg-slate-50 dark:bg-[#1c2836] p-4 md:p-5 rounded-3xl border border-slate-100 dark:border-[#253447] flex flex-col md:flex-row-reverse gap-4 items-center">
                         <div
                             class="w-full md:w-48 h-36 rounded-2xl overflow-hidden shrink-0 border border-slate-200 dark:border-[#253447]">
-                            <img src="assets/img/hero-santri.webp"
+                            <img loading="lazy" decoding="async" src="assets/img/hero-santri.webp"
                                 alt="Rebana Az-Zahra" class="w-full h-full object-cover">
                         </div>
                         <div class="space-y-1.5 w-full">
@@ -6014,7 +6013,7 @@
                         class="bg-slate-50 dark:bg-[#1c2836] p-4 md:p-5 rounded-3xl border border-slate-100 dark:border-[#253447] flex flex-col md:flex-row gap-4 items-center">
                         <div
                             class="w-full md:w-48 h-36 rounded-2xl overflow-hidden shrink-0 border border-slate-200 dark:border-[#253447]">
-                            <img src="assets/img/hero-santri.webp"
+                            <img loading="lazy" decoding="async" src="assets/img/hero-santri.webp"
                                 alt="Divisi PERS" class="w-full h-full object-cover">
                         </div>
                         <div class="space-y-1.5 w-full">
@@ -6040,7 +6039,7 @@
                         class="bg-slate-50 dark:bg-[#1c2836] hover:bg-red-50 dark:hover:bg-red-950/20 p-4 md:p-5 rounded-3xl border border-slate-100 dark:border-[#253447] flex flex-col md:flex-row-reverse gap-4 items-center cursor-pointer transition group">
                         <div
                             class="w-full md:w-48 h-36 rounded-2xl overflow-hidden shrink-0 border border-slate-200 dark:border-[#253447]">
-                            <img src="assets/img/hero-santri.webp"
+                            <img loading="lazy" decoding="async" src="assets/img/hero-santri.webp"
                                 alt="Poskestren" class="w-full h-full object-cover">
                         </div>
                         <div class="space-y-1.5 w-full">
@@ -6422,7 +6421,7 @@
                     </div>
                     <div id="highlight-video-container"
                         class="relative aspect-video rounded-3xl overflow-hidden shadow-md border border-slate-200 dark:border-[#253447] bg-black group">
-                        <img src="https://i.ytimg.com/vi/ZQZqPcAlrk0/hqdefault.jpg"
+                        <img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/ZQZqPcAlrk0/hqdefault.jpg"
                             alt="Thumbnail Video Dokumentasi Pesantren"
                             loading="lazy" decoding="async"
                             class="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity">
@@ -9449,7 +9448,7 @@
                         </div>
 
                         <!-- Lembar Gambar Mushaf Kemenag RI (WebP) -->
-                        <img id="quran-mushaf-img" src="" alt="Mushaf Standar Kemenag RI"
+                        <img loading="lazy" decoding="async" id="quran-mushaf-img" src="" alt="Mushaf Standar Kemenag RI"
                             class="hidden w-auto max-w-full max-h-[68vh] sm:max-h-[82vh] object-contain rounded-xl bg-transparent shadow-xs transition-transform duration-200 ease-out origin-center cursor-zoom-in"
                             onload="if (typeof onMushafImageLoaded === 'function') onMushafImageLoaded()"
                             onerror="if (typeof onMushafImageError === 'function') onMushafImageError()"
@@ -9918,7 +9917,7 @@
                 <!-- Foto Utama Berita (16:9) -->
                 <div id="detail-news-img-container"
                     class="w-full aspect-video rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800 border border-slate-100 dark:border-slate-800">
-                    <img id="detail-news-img" src="" alt="Foto Berita" class="w-full h-full object-cover">
+                    <img loading="lazy" decoding="async" id="detail-news-img" src="" alt="Foto Berita" class="w-full h-full object-cover">
                 </div>
 
                 <!-- Ringkasan Cuplikan (Lead Text) -->
@@ -10751,7 +10750,7 @@
 
                     <!-- Ilustrasi Gambar Petunjuk -->
                     <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200/80 dark:border-[#1e2d3d] bg-slate-900 group relative">
-                        <img src="assets/img/panduan/step1-buka-web.svg" alt="Langkah 1: Buka Website Resmi"
+                        <img loading="lazy" decoding="async" src="assets/img/panduan/step1-buka-web.svg" alt="Langkah 1: Buka Website Resmi"
                             class="w-full h-auto object-cover max-h-[380px] transition-transform duration-300 group-hover:scale-[1.01]" />
                     </div>
 
@@ -10821,7 +10820,7 @@
                     <!-- Panel Android -->
                     <div id="panduan-os-panel-android" class="space-y-4">
                         <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200/80 dark:border-[#1e2d3d] bg-slate-900 group">
-                            <img src="assets/img/panduan/step2-install-android.svg" alt="Langkah 2: Instalasi di Android Chrome"
+                            <img loading="lazy" decoding="async" src="assets/img/panduan/step2-install-android.svg" alt="Langkah 2: Instalasi di Android Chrome"
                                 class="w-full h-auto object-cover max-h-[380px] transition-transform duration-300 group-hover:scale-[1.01]" />
                         </div>
 
@@ -10856,7 +10855,7 @@
                     <!-- Panel iPhone (iOS Safari) -->
                     <div id="panduan-os-panel-ios" class="hidden space-y-4">
                         <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200/80 dark:border-[#1e2d3d] bg-slate-900 group">
-                            <img src="assets/img/panduan/step2-install-iphone.svg" alt="Langkah 2: Instalasi di iPhone Safari"
+                            <img loading="lazy" decoding="async" src="assets/img/panduan/step2-install-iphone.svg" alt="Langkah 2: Instalasi di iPhone Safari"
                                 class="w-full h-auto object-cover max-h-[380px] transition-transform duration-300 group-hover:scale-[1.01]" />
                         </div>
 
@@ -10885,7 +10884,7 @@
                     </div>
 
                     <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200/80 dark:border-[#1e2d3d] bg-slate-900 group">
-                        <img src="assets/img/panduan/step3-sinkron-nis.svg" alt="Langkah 3: Sinkronisasi NIS Santri"
+                        <img loading="lazy" decoding="async" src="assets/img/panduan/step3-sinkron-nis.svg" alt="Langkah 3: Sinkronisasi NIS Santri"
                             class="w-full h-auto object-cover max-h-[380px] transition-transform duration-300 group-hover:scale-[1.01]" />
                     </div>
 
@@ -10929,7 +10928,7 @@
                     </div>
 
                     <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200/80 dark:border-[#1e2d3d] bg-slate-900 group">
-                        <img src="assets/img/panduan/step4-verifikasi-otp.svg" alt="Langkah 4: Verifikasi OTP WhatsApp"
+                        <img loading="lazy" decoding="async" src="assets/img/panduan/step4-verifikasi-otp.svg" alt="Langkah 4: Verifikasi OTP WhatsApp"
                             class="w-full h-auto object-cover max-h-[380px] transition-transform duration-300 group-hover:scale-[1.01]" />
                     </div>
 
@@ -10965,7 +10964,7 @@
                     </div>
 
                     <div class="rounded-2xl overflow-hidden shadow-md border border-slate-200/80 dark:border-[#1e2d3d] bg-slate-900 group">
-                        <img src="assets/img/panduan/step5-dashboard-wali.svg" alt="Langkah 5: Fitur Utama Portal Wali Santri"
+                        <img loading="lazy" decoding="async" src="assets/img/panduan/step5-dashboard-wali.svg" alt="Langkah 5: Fitur Utama Portal Wali Santri"
                             class="w-full h-auto object-cover max-h-[380px] transition-transform duration-300 group-hover:scale-[1.01]" />
                     </div>
 
@@ -11472,7 +11471,7 @@
             <div id="home-poster-img-wrapper"
                 class="relative w-full aspect-[4/5] bg-brand-950 overflow-hidden cursor-pointer rounded-3xl"
                 onclick="openNotifFromPoster()" title="Ketuk untuk buka submenu Pengumuman">
-                <img id="home-poster-img" src="" alt="Poster Pengumuman"
+                <img loading="lazy" decoding="async" id="home-poster-img" src="" alt="Poster Pengumuman"
                     class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
 
                 <!-- Hint Bar di bagian bawah poster -->
@@ -11510,7 +11509,7 @@
                 <!-- Optional Image -->
                 <div id="notif-detail-img-wrapper"
                     class="hidden rounded-2xl overflow-hidden border border-slate-100 dark:border-[#253447] max-h-64 bg-slate-100 dark:bg-slate-900">
-                    <img id="notif-detail-img" src="" alt="Notifikasi Banner" class="w-full h-full object-cover">
+                    <img loading="lazy" decoding="async" id="notif-detail-img" src="" alt="Notifikasi Banner" class="w-full h-full object-cover">
                 </div>
 
                 <h2 id="notif-detail-title"
@@ -11545,7 +11544,7 @@
         <div class="flex items-center space-x-3 min-w-0">
             <div
                 class="w-10 h-10 rounded-xl bg-white dark:bg-emerald-950 p-1 flex items-center justify-center shadow-sm shrink-0 border border-emerald-500/20">
-                <img src="assets/img/splash-logo.png" alt="Logo" class="w-full h-full object-contain">
+                <img loading="lazy" decoding="async" src="assets/img/splash-logo.png" alt="Logo" class="w-full h-full object-contain">
             </div>
             <div class="min-w-0">
                 <h4 class="text-xs sm:text-sm font-extrabold text-slate-800 dark:text-slate-100 truncate">
@@ -11690,7 +11689,7 @@
                 <!-- Guru 1 -->
                 <div class="bg-slate-50 dark:bg-[#1c2836] rounded-2xl p-3 sm:p-4 border border-slate-200/80 dark:border-[#253447] text-center shadow-xs">
                     <div class="aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-800 mb-2.5 relative">
-                        <img src="assets/img/guru_5.jpg" alt="Wahyuni Arida Agustina, S.Pd" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/img/guru_5.jpg" alt="Wahyuni Arida Agustina, S.Pd" class="w-full h-full object-cover">
                         <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-slate-900/75 text-white text-[9px] font-bold">Karakter</span>
                     </div>
                     <h4 class="font-bold text-slate-900 dark:text-white text-xs sm:text-sm leading-tight">Wahyuni Arida Agustina, S.Pd</h4>
@@ -11699,7 +11698,7 @@
                 <!-- Guru 2 -->
                 <div class="bg-slate-50 dark:bg-[#1c2836] rounded-2xl p-3 sm:p-4 border border-slate-200/80 dark:border-[#253447] text-center shadow-xs">
                     <div class="aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-800 mb-2.5 relative">
-                        <img src="assets/img/guru_6.jpg" alt="Emi Sulastri, S.Pd" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/img/guru_6.jpg" alt="Emi Sulastri, S.Pd" class="w-full h-full object-cover">
                         <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-slate-900/75 text-white text-[9px] font-bold">Sosial</span>
                     </div>
                     <h4 class="font-bold text-slate-900 dark:text-white text-xs sm:text-sm leading-tight">Emi Sulastri, S.Pd</h4>
@@ -11708,7 +11707,7 @@
                 <!-- Guru 3 -->
                 <div class="bg-slate-50 dark:bg-[#1c2836] rounded-2xl p-3 sm:p-4 border border-slate-200/80 dark:border-[#253447] text-center shadow-xs">
                     <div class="aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-800 mb-2.5 relative">
-                        <img src="assets/img/guru_1.jpg" alt="Susriandi, S.Pd" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/img/guru_1.jpg" alt="Susriandi, S.Pd" class="w-full h-full object-cover">
                         <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-slate-900/75 text-white text-[9px] font-bold">Bahasa</span>
                     </div>
                     <h4 class="font-bold text-slate-900 dark:text-white text-xs sm:text-sm leading-tight">Susriandi, S.Pd</h4>
@@ -11717,7 +11716,7 @@
                 <!-- Guru 4 -->
                 <div class="bg-slate-50 dark:bg-[#1c2836] rounded-2xl p-3 sm:p-4 border border-slate-200/80 dark:border-[#253447] text-center shadow-xs">
                     <div class="aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-800 mb-2.5 relative">
-                        <img src="assets/img/guru_2.jpg" alt="Arsyad Edi, SS" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/img/guru_2.jpg" alt="Arsyad Edi, SS" class="w-full h-full object-cover">
                         <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-slate-900/75 text-white text-[9px] font-bold">Bahasa</span>
                     </div>
                     <h4 class="font-bold text-slate-900 dark:text-white text-xs sm:text-sm leading-tight">Arsyad Edi, SS</h4>
@@ -11726,7 +11725,7 @@
                 <!-- Guru 5 -->
                 <div class="bg-slate-50 dark:bg-[#1c2836] rounded-2xl p-3 sm:p-4 border border-slate-200/80 dark:border-[#253447] text-center shadow-xs">
                     <div class="aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-800 mb-2.5 relative">
-                        <img src="assets/img/guru_3.jpg" alt="Hasbullah, S.Kom" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/img/guru_3.jpg" alt="Hasbullah, S.Kom" class="w-full h-full object-cover">
                         <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-slate-900/75 text-white text-[9px] font-bold">TIK &amp; Lab</span>
                     </div>
                     <h4 class="font-bold text-slate-900 dark:text-white text-xs sm:text-sm leading-tight">Hasbullah, S.Kom</h4>
@@ -11735,7 +11734,7 @@
                 <!-- Guru 6 -->
                 <div class="bg-slate-50 dark:bg-[#1c2836] rounded-2xl p-3 sm:p-4 border border-slate-200/80 dark:border-[#253447] text-center shadow-xs">
                     <div class="aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-800 mb-2.5 relative">
-                        <img src="assets/img/guru_4.jpg" alt="Aidiyah, S.Pd" class="w-full h-full object-cover">
+                        <img loading="lazy" decoding="async" src="assets/img/guru_4.jpg" alt="Aidiyah, S.Pd" class="w-full h-full object-cover">
                         <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-slate-900/75 text-white text-[9px] font-bold">Sains</span>
                     </div>
                     <h4 class="font-bold text-slate-900 dark:text-white text-xs sm:text-sm leading-tight">Aidiyah, S.Pd</h4>
@@ -11760,7 +11759,7 @@
 
             <!-- Image View -->
             <div class="relative flex-1 min-h-[220px] max-h-[65vh] flex items-center justify-center bg-black/50 p-2">
-                <img id="lightbox-galeri-img" src="" alt="Pratinjau Foto" class="max-w-full max-h-[60vh] object-contain rounded-xl select-none">
+                <img loading="lazy" decoding="async" id="lightbox-galeri-img" src="" alt="Pratinjau Foto" class="max-w-full max-h-[60vh] object-contain rounded-xl select-none">
             </div>
 
             <!-- Caption & Details -->
@@ -11828,9 +11827,7 @@
     <script src="js/programs.js?v=32" defer></script>
     <!-- Skrip fitur (ppdb, ibadah, kiblat, manaqib, jadwal-sholat, alumni, panduan) dimuat on-demand saat tab dibuka -->
 
-    <!-- Main Controller & Navigation -->
-    <script src="js/roles.js?v=30" defer></script>
-    <script src="js/auth.js?v=30" defer></script>
+    <!-- Main Controller & Navigation (roles.js & auth.js dimuat on-demand saat login/pengaturan) -->
     <script src="js/main.js?v=44" defer></script>
     <script src="js/scroll-animations.js?v=2" defer></script>
 

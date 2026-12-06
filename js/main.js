@@ -539,7 +539,9 @@
                 loadScriptOnDemand('js/ppdb.js');
             } else if (tabId === 'panduan') {
                 loadScriptOnDemand('js/panduan.js?v=1');
-            } else if (tabId === 'pengaturan' || tabId === 'login' || tabId === 'admin') {
+            } else if (tabId === 'pengaturan' || tabId === 'login' || tabId === 'admin' || tabId === 'akun') {
+                loadScriptOnDemand('js/roles.js?v=30');
+                loadScriptOnDemand('js/auth.js?v=30');
                 loadScriptOnDemand('https://accounts.google.com/gsi/client');
             }
             // Guard Decoupling: Jika tab admin diminta dari portal publik tanpa elemen page-admin, arahkan ke aplikasi internal /admin
