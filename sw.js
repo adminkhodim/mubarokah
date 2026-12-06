@@ -6,7 +6,7 @@ const PRECACHE_URLS = [
   '/',
   '/index.html',
   '/app',
-  '/app.html',
+  '/app/index.html',
   '/admin',
   '/manifest.json',
   '/css/styles.min.css',
@@ -129,7 +129,7 @@ self.addEventListener('fetch', event => {
               const reqUrl = new URL(event.request.url);
               const path = reqUrl.pathname.replace(/\/+$/, '') || '/';
               if (path === '/app' || path.startsWith('/app/') || path.endsWith('app.html') || path === '/admin' || path === '/administrator') {
-                return caches.match('/app.html') || caches.match('/app') || caches.match('/index.html') || caches.match('/');
+                return caches.match('/app/index.html') || caches.match('/app') || caches.match('/index.html') || caches.match('/');
               }
             } catch (e) { }
             return caches.match('/index.html') || caches.match('/');
