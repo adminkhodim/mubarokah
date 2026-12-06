@@ -522,6 +522,7 @@
             if (_ibadahDataLoaded) return;
             _ibadahDataLoaded = true;
             loadScriptOnDemand('js/ibadah.js');
+            loadScriptOnDemand('js/jadwal-sholat.js');
             ['data-maulid-dibai.js', 'data-qasidah-burdah.js', 'data-tahlil-yasin.js'].forEach(loadScriptOnDemand);
         }
 
