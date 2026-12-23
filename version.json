@@ -4,7 +4,7 @@
     "title": "Konfigurasi Tenant, Optimasi Cache, Modularisasi Admin & Pemisahan Portal",
     "highlights": [
         "Melengkapi identitas tenant, branding, dan kontak PPTQ Roudlotul Mubarokah",
-        "Menambahkan Cache-Control headers di vercel.json dan pembaruan Service Worker cache (v70)",
+        "Menambahkan Cache-Control headers di vercel.json dan pembaruan Service Worker cache (v71)",
         "Modularisasi js/admin.js ke 6 modul domain di js/admin/ serta pemisahan portal app/index.html & admin/index.html",
         "Menambahkan test runner (npm test, test:syntax) dan workflow CI/CD GitHub Actions"
     ]

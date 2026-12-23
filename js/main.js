@@ -211,7 +211,12 @@
                 switchTab('poskestren', false);
             } else if (path === '/app' || path.startsWith('/app/') || path.endsWith('app.html')) {
                 document.body.classList.remove('is-admin-view');
-                if (document.getElementById('page-admin')) {
+                const hasAppShell = Boolean(
+                    document.getElementById('page-admin') ||
+                    document.querySelector('link[rel="canonical"][href$="/app"]') ||
+                    document.body.classList.contains('is-app-mode')
+                );
+                if (hasAppShell) {
                     if (path === '/app/ibadah' || path.startsWith('/app/ibadah/')) {
                         if (path === '/app/ibadah/quran') switchTab('quran-index', false);
                         else if (path === '/app/ibadah/quran/baca') switchTab('quran-detail', false);
@@ -271,7 +276,12 @@
                         switchTab('beranda', false);
                     }
                 } else {
-                    window.location.href = window.location.protocol === 'file:' ? 'app.html' : path;
+                    const targetHref = window.location.protocol === 'file:' ? 'app.html' : path;
+                    if (window.location.protocol === 'file:' || window.location.pathname.replace(/\/+$/, '') !== path) {
+                        window.location.href = targetHref;
+                    } else {
+                        switchTab('beranda', false);
+                    }
                 }
             } else if (path === '/administrator' || path === '/admin') {
                 document.body.classList.add('is-admin-view');
@@ -400,7 +410,12 @@
             } else if (path === '/layanan/portal-ibadah/quran/halaman') {
                 switchTab('quran-page', false);
             } else if (path === '/app' || path.startsWith('/app/') || path.endsWith('app.html')) {
-                if (document.getElementById('page-admin')) {
+                const hasAppShell = Boolean(
+                    document.getElementById('page-admin') ||
+                    document.querySelector('link[rel="canonical"][href$="/app"]') ||
+                    document.body.classList.contains('is-app-mode')
+                );
+                if (hasAppShell) {
                     if (path === '/app/ibadah' || path.startsWith('/app/ibadah/')) {
                         if (path === '/app/ibadah/quran') switchTab('quran-index', false);
                         else if (path === '/app/ibadah/quran/baca') switchTab('quran-detail', false);
@@ -460,11 +475,16 @@
                         switchTab('beranda', false);
                     }
                 } else {
-                    window.location.href = window.location.protocol === 'file:' ? 'app.html' : path;
+                    const targetHref = window.location.protocol === 'file:' ? 'app.html' : path;
+                    if (window.location.protocol === 'file:' || window.location.pathname.replace(/\/+$/, '') !== path) {
+                        window.location.href = targetHref;
+                    } else {
+                        switchTab('beranda', false);
+                    }
                 }
             } else if (path === '/administrator' || path === '/admin') {
                 if (!document.getElementById('page-admin')) {
-                    window.location.href = window.location.protocol === 'file:' ? 'app.html' : '/app';
+                    window.location.href = window.location.protocol === 'file:' ? 'app.html' : '/admin';
                     return;
                 }
                 const isMobile = window.innerWidth < 768;
@@ -567,7 +587,7 @@
                                  (typeof isStandalone === 'function' && isStandalone()) ||
                                  document.body.classList.contains('is-app-mode') ||
                                  document.body.classList.contains('is-pwa-standalone') ||
-                                 (document.getElementById('page-admin') && !document.getElementById('hero-carousel'));
+                                 ((document.getElementById('page-admin') || document.querySelector('link[rel="canonical"][href$="/app"]')) && !document.getElementById('hero-carousel'));
 
             // Jangan pernah alihkan ke tab admin jika sedang di rute /app atau mode PWA!
             if (tabId === 'pengaturan' && window.innerWidth >= 1024 && !isAppContext) {
