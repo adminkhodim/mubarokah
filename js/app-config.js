@@ -131,7 +131,7 @@
             manifestName: "Mubarokah App",
             manifestShortName: "Mubarokah",
             manifestDescription: "Portal Pesantren & Layanan Tahfidz Terpadu",
-            serviceWorkerCacheName: "mubarokah-cache-v2"
+            serviceWorkerCacheName: "mubarokah-cache-v70"
         })
     });
 

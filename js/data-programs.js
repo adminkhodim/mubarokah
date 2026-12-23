@@ -13,7 +13,7 @@ const PROGRAM_DATA = [
         "detail": {
             "tagline": "\"Membangun Fondasi Keilmuan dan Karakter Islami Sejak Dini\"",
             "summary": "Program MA Tahfidz yang memadukan pendidikan formal (kurikulum nasional) dengan pendidikan agama Islam yang mendalam, termasuk tahfidz dasar dan pembentukan karakter/adab harian yang menyenangkan.",
-            "video": "https://www.youtube.com/embed/videoseries?list=PL_XQ&rel=0",
+            "video": "",
             "videoTitle": "Video Profil MA Tahfidz",
             "keunggulan": [
                 {
@@ -114,7 +114,7 @@ const PROGRAM_DATA = [
         "detail": {
             "tagline": "Mencetak Generasi Rabbani Berjiwa Qur'ani Sejak Dini",
             "summary": "Program Pesantren Tahfidz Anak didesain khusus untuk membentuk karakter santri usia sekolah dasar agar mencintai Al-Qur'an melalui suasana belajar yang hangat, ramah anak, dan terstruktur. Fokus utama kami tidak hanya hafalan, tetapi juga pembentukan akhlakul karimah.",
-            "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+            "video": "",
             "videoTitle": "Dokumentasi Kegiatan Santri Tahfidz Anak",
             "keunggulan": [
                 {
@@ -246,7 +246,7 @@ const PROGRAM_DATA = [
         "detail": {
             "tagline": "Membentuk Huffazh Berwawasan Luas & Berakhlak Qur'ani",
             "summary": "Program Dewasa Putra dirancang bagi lulusan SMP/SMA/Mahasiswa/Umum yang ingin fokus menghafal Al-Qur'an 30 Juz secara intensif disertai dengan pengusaan ilmu tajwid sanad, bahasa Arab dasar, dan pemahaman kitab-kitab turats (kitab kuning).",
-            "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+            "video": "",
             "videoTitle": "Suasana Belajar & Setoran Santri Dewasa Putra",
             "keunggulan": [
                 {
@@ -378,7 +378,7 @@ const PROGRAM_DATA = [
         "detail": {
             "tagline": "Mencetak Haafizhah Shalihat, Pendidik Generasi Masa Depan",
             "summary": "Program Dewasa Putri difokuskan untuk membantu mahasiswi/alumni/umum menghafal Al-Qur'an dalam lingkungan asrama putri yang sangat aman, privat, dan kondusif. Didampingi ustadzah haafizhah bersanad serta dibekali pemahaman fikih wanita.",
-            "video": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+            "video": "",
             "videoTitle": "Profil & Kegiatan Asrama Tahfidz Dewasa Putri",
             "keunggulan": [
                 {

@@ -98,7 +98,7 @@ module.exports = async function handler(req, res) {
         if (req.method === 'GET') {
             const action = req.query && req.query.action;
             // Add edge caching for public read data (getKabar, getBanner, getGaleri, etc.)
-            if (action === 'getKabar' || action === 'getBanner' || action === 'getGaleri' || action === 'getUnitKegiatan' || action === 'getNotifikasi') {
+            if (action === 'getKabar' || action === 'getBanner' || action === 'getGaleri' || action === 'getUnitKegiatan' || action === 'getNotifikasi' || action === 'program.listPublished') {
                 res.setHeader('Cache-Control', 's-maxage=60, stale-while-revalidate=300');
             }
             const getUrl = new URL(scriptUrl);

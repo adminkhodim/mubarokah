@@ -399,14 +399,21 @@
                         </section>
 
                         <!-- C. VIDEO CHANNEL YOUTUBE -->
+                        ${(() => {
+                            const rawVideo = (d.video || '').trim();
+                            if (!rawVideo || rawVideo.includes('dQw4w9WgXcQ') || rawVideo.includes('list=PL_XQ')) return '';
+                            const embedUrl = (typeof formatYoutubeEmbedUrl === 'function') ? formatYoutubeEmbedUrl(rawVideo) : rawVideo;
+                            if (!embedUrl) return '';
+                            return `
                         <section class="space-y-2">
                             <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest flex items-center">
                                 <span class="w-1.5 h-4 bg-brand-600 rounded-full mr-2"></span> Video Profil Kegiatan
                             </h3>
                             <div class="relative aspect-video rounded-3xl overflow-hidden shadow-md border border-slate-200 dark:border-[#253447] bg-black">
-                                <iframe class="w-full h-full" src="${(typeof formatYoutubeEmbedUrl === 'function') ? formatYoutubeEmbedUrl(d.video) : d.video}" title="${d.videoTitle}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                                <iframe class="w-full h-full" src="${embedUrl}" title="${d.videoTitle || 'Video Profil Kegiatan'}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" loading="lazy" allowfullscreen></iframe>
                             </div>
-                        </section>
+                        </section>`;
+                        })()}
 
                         <!-- D. KEUNGGULAN & METODE PEMBELAJARAN -->
                         <section class="space-y-3">

@@ -1,6 +1,6 @@
 /// <reference lib="webworker" />
 
-const CACHE_NAME = 'mubarokah-cache-v69';
+const CACHE_NAME = 'mubarokah-cache-v70';
 
 const PRECACHE_URLS = [
   '/',
@@ -125,14 +125,17 @@ self.addEventListener('fetch', event => {
             return cachedResponse;
           }
           if (event.request.mode === 'navigate') {
+            let fallbacks = ['/index.html', '/'];
             try {
               const reqUrl = new URL(event.request.url);
               const path = reqUrl.pathname.replace(/\/+$/, '') || '/';
               if (path === '/app' || path.startsWith('/app/') || path.endsWith('app.html') || path === '/admin' || path === '/administrator') {
-                return caches.match('/app/index.html') || caches.match('/app') || caches.match('/index.html') || caches.match('/');
+                fallbacks = ['/app/index.html', '/app', '/index.html', '/'];
               }
             } catch (e) { }
-            return caches.match('/index.html') || caches.match('/');
+            return fallbacks.reduce((chain, fallbackUrl) => {
+              return chain.then(hit => hit || caches.match(fallbackUrl));
+            }, Promise.resolve(undefined));
           }
         });
       })
