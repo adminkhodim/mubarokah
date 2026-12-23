@@ -281,8 +281,9 @@
             }
 
             try {
-                const data = await apiGet('alumni.getTestimonials');
-                renderTestimonialsList(container, data);
+                const res = await apiGet('alumni.getTestimonials');
+                const list = Array.isArray(res) ? res : (res && Array.isArray(res.data) ? res.data : []);
+                renderTestimonialsList(container, list);
             } catch (err) {
                 console.error(err);
                 container.innerHTML = '<div class="md:col-span-3 text-center text-xs text-rose-500 py-10">Gagal memuat testimoni.</div>';
@@ -290,7 +291,8 @@
         }
 
         function renderTestimonialsList(container, data) {
-            if (!data || data.length === 0) {
+            const items = Array.isArray(data) ? data : (data && Array.isArray(data.data) ? data.data : []);
+            if (items.length === 0) {
                 container.innerHTML = '<div class="md:col-span-3 text-center text-xs text-slate-500 dark:text-slate-400 py-10">Belum ada testimoni terbaru.</div>';
                 return;
             }
@@ -298,7 +300,7 @@
             container.innerHTML = '';
             const colors = ['brand', 'purple', 'sky', 'rose', 'amber'];
 
-            data.forEach((item, index) => {
+            items.forEach((item, index) => {
                 const color = colors[index % colors.length];
                 const inisial = (item.nama || 'AL').substring(0, 2).toUpperCase();
                 

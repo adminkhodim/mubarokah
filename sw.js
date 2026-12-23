@@ -1,6 +1,6 @@
 /// <reference lib="webworker" />
 
-const CACHE_NAME = 'mubarokah-cache-v71';
+const CACHE_NAME = 'mubarokah-cache-v72';
 
 const PRECACHE_URLS = [
   '/',
@@ -36,7 +36,10 @@ const PRECACHE_URLS = [
   '/js/tpq.js',
   '/js/sorogan.js',
   '/js/presensi.js',
-  '/js/keuangan.js',
+  '/js/keuangan-core.js',
+  '/js/keuangan-kasir.js',
+  '/js/keuangan-santri.js',
+  '/js/akuntansi.js',
   '/js/madin.js',
   '/js/panduan.js',
   '/js/main.js',
