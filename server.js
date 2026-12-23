@@ -22,8 +22,53 @@ const MIME_TYPES = {
   '.ttf': 'font/ttf'
 };
 
+const authHandler = require('./api/auth.js');
+
 const server = http.createServer((req, res) => {
-  let reqPath = decodeURI(req.url.split('?')[0]);
+  const [rawPath, rawQuery = ''] = req.url.split('?');
+  let reqPath = decodeURI(rawPath);
+
+  // Mount real serverless /api/auth handler for local dev (no auth bypass)
+  if (reqPath === '/api/auth') {
+    req.query = Object.fromEntries(new URLSearchParams(rawQuery));
+    res.status = (code) => {
+      res.statusCode = code;
+      return res;
+    };
+    res.json = (data) => {
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.end(JSON.stringify(data));
+      return res;
+    };
+    const origEnd = res.end.bind(res);
+    res.send = (data) => {
+      if (typeof data === 'object' && data !== null) return res.json(data);
+      return origEnd(data);
+    };
+
+    if (req.method === 'POST' || req.method === 'PUT' || req.method === 'PATCH') {
+      let body = '';
+      req.on('data', chunk => { body += chunk; });
+      req.on('end', () => {
+        try {
+          req.body = body ? JSON.parse(body) : {};
+        } catch {
+          req.body = body;
+        }
+        Promise.resolve(authHandler(req, res)).catch(err => {
+          console.error('[DEV SERVER] /api/auth error:', err);
+          if (!res.headersSent) res.status(500).json({ status: 'error', message: err.message });
+        });
+      });
+    } else {
+      req.body = null;
+      Promise.resolve(authHandler(req, res)).catch(err => {
+        console.error('[DEV SERVER] /api/auth error:', err);
+        if (!res.headersSent) res.status(500).json({ status: 'error', message: err.message });
+      });
+    }
+    return;
+  }
 
   // Routing rules matching vercel.json
   if (reqPath === '/' || reqPath === '') {

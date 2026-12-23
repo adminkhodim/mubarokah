@@ -10,7 +10,7 @@
  *    - /app/pengaturan  -> tab 'pengaturan'
  * 3. Slug /admin dan /administrator membuka tab 'admin' (SIMTren Management Portal)
  * 4. Bottom navbar aktif pada /app dan seluruh /app/* di mobile, dan disembunyikan di landing page (/)
- * 5. Verifikasi integrasi app.html, main.js, pwa.js, dan Service Worker v62
+ * 5. Verifikasi integrasi admin/index.html, main.js, pwa.js, dan Service Worker v62
  */
 
 const assert = require('assert');
@@ -19,18 +19,18 @@ const path = require('path');
 
 console.log('🧪 Memulai Pengujian Routing Arsitektur 3-Slug & Sub-Slug Konsisten (/ vs /app/* vs /admin)...');
 
-// 1. Verifikasi script inisialisasi di app.html
-const appHtmlPath = path.resolve(__dirname, '../app.html');
+// 1. Verifikasi script inisialisasi di admin/index.html
+const appHtmlPath = path.resolve(__dirname, '../admin/index.html');
 const appHtml = fs.readFileSync(appHtmlPath, 'utf8');
 
-assert(appHtml.includes("switchTab('admin', false);"), 'app.html harus mengarahkan /admin ke tab admin');
-assert(appHtml.includes("switchTab('beranda', false);"), 'app.html harus mengarahkan /app ke tab beranda');
-assert(appHtml.includes("switchTab('ibadah', false);"), 'app.html harus mengarahkan /app/ibadah ke tab ibadah');
-assert(appHtml.includes("switchTab('kalender', false);"), 'app.html harus mengarahkan /app/kalender ke tab kalender');
-assert(appHtml.includes("switchTab('pengaturan', false);"), 'app.html harus mengarahkan /app/pengaturan ke tab pengaturan');
-assert(appHtml.includes('id="beranda-mobile-app"'), 'app.html harus memuat kontainer #beranda-mobile-app untuk mobile dashboard');
-assert(/src="js\/main\.js\?v=(4[3-9]|[5-9]\d+)"/.test(appHtml), 'Versi js/main.js di app.html harus di-bump ke v=43 atau lebih tinggi');
-console.log('  ✅ 1. app.html berhasil mengintegrasikan rute sub-slug /app/* dan kontainer mobile app');
+assert(appHtml.includes("switchTab('admin', false);"), 'admin/index.html harus mengarahkan /admin ke tab admin');
+assert(appHtml.includes("switchTab('beranda', false);"), 'admin/index.html harus mengarahkan /app ke tab beranda');
+assert(appHtml.includes("switchTab('ibadah', false);"), 'admin/index.html harus mengarahkan /app/ibadah ke tab ibadah');
+assert(appHtml.includes("switchTab('kalender', false);"), 'admin/index.html harus mengarahkan /app/kalender ke tab kalender');
+assert(appHtml.includes("switchTab('pengaturan', false);"), 'admin/index.html harus mengarahkan /app/pengaturan ke tab pengaturan');
+assert(appHtml.includes('id="beranda-mobile-app"'), 'admin/index.html harus memuat kontainer #beranda-mobile-app untuk mobile dashboard');
+assert(/src="js\/main\.js\?v=(4[3-9]|[5-9]\d+)"/.test(appHtml), 'Versi js/main.js di admin/index.html harus di-bump ke v=43 atau lebih tinggi');
+console.log('  ✅ 1. admin/index.html berhasil mengintegrasikan rute sub-slug /app/* dan kontainer mobile app');
 
 // 2. Verifikasi logika di js/main.js
 const mainJsPath = path.resolve(__dirname, '../js/main.js');

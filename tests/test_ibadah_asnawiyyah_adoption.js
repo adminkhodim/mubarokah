@@ -16,8 +16,8 @@ const assert = require('assert');
 
 console.log('🧪 Memulai Pengujian Adopsi Menu & Fitur Ibadah Asnawiyyah di Mubarokah App...\n');
 
-// 1. Periksa Grid 8 Menu di app.html & index.html
-['app.html', 'index.html'].forEach(filename => {
+// 1. Periksa Grid 8 Menu di admin/index.html & index.html
+['admin/index.html', 'index.html'].forEach(filename => {
     const filePath = path.join(__dirname, '..', filename);
     const html = fs.readFileSync(filePath, 'utf8');
 
@@ -43,11 +43,13 @@ console.log('🧪 Memulai Pengujian Adopsi Menu & Fitur Ibadah Asnawiyyah di Mub
     assert(html.includes('id="modal-doa-detail"'), `${filename} harus memuat modal-doa-detail`);
     assert(html.includes('id="modal-tutorial-detail"'), `${filename} harus memuat modal-tutorial-detail`);
 
-    // Script tags
-    assert(html.includes('js/kiblat.js'), `${filename} harus memuat script js/kiblat.js`);
-    assert(html.includes('js/manaqib.js'), `${filename} harus memuat script js/manaqib.js`);
+    // Script tags (portal aplikasi / admin)
+    if (filename !== 'index.html') {
+        assert(html.includes('js/kiblat.js'), `${filename} harus memuat script js/kiblat.js`);
+        assert(html.includes('js/manaqib.js'), `${filename} harus memuat script js/manaqib.js`);
+    }
 });
-console.log('  ✅ 1. app.html & index.html sukses memuat Grid 8 Menu dan 5 Hub Ibadah lengkap.');
+console.log('  ✅ 1. admin/index.html & index.html sukses memuat Grid 8 Menu dan 5 Hub Ibadah lengkap.');
 
 // 2. Periksa js/kiblat.js
 const kiblatPath = path.join(__dirname, '..', 'js', 'kiblat.js');

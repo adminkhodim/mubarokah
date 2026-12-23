@@ -3,7 +3,7 @@
  * 
  * Comprehensive Unit Test Suite untuk Fitur Izin Asatidz & Pendelegasian Badal
  * pada Modul Tahfidz Pesantren Mubarokah:
- * 1. Verifikasi markup UI, modal, form input, dan banner di app.html
+ * 1. Verifikasi markup UI, modal, form input, dan banner di admin/index.html
  * 2. Verifikasi script loader dan cache version di sw.js
  * 3. Verifikasi frontend controller dan handler di js/izin-asatidz.js
  * 4. Verifikasi badge dan visual indicators Badal di js/tahfidz.js
@@ -19,14 +19,14 @@ const vm = require('vm');
 console.log('🧪 Memulai Pengujian Komprehensif: Fitur Izin Asatidz & Pendelegasian Badal...');
 
 // ============================================================================
-// 1. VERIFIKASI MARKUP UI DI app.html
+// 1. VERIFIKASI MARKUP UI DI admin/index.html
 // ============================================================================
-console.log('\n--- 1. Pengujian Markup UI (app.html) ---');
-const appHtmlPath = path.resolve(__dirname, '../app.html');
+console.log('\n--- 1. Pengujian Markup UI (admin/index.html) ---');
+const appHtmlPath = path.resolve(__dirname, '../admin/index.html');
 const appHtml = fs.readFileSync(appHtmlPath, 'utf8');
 
 // 1.1 Tombol Trigger Header
-assert(appHtml.includes('openIzinAsatidzModal()'), 'Tombol openIzinAsatidzModal() harus ada di header Tahfidz app.html');
+assert(appHtml.includes('openIzinAsatidzModal()'), 'Tombol openIzinAsatidzModal() harus ada di header Tahfidz admin/index.html');
 assert(appHtml.includes('Izin Asatidz'), 'Label tombol "Izin Asatidz" harus ada di header Tahfidz');
 console.log('  ✅ 1.1 Tombol trigger modal Izin Asatidz terpasang di header toolbar Tahfidz');
 
@@ -68,8 +68,8 @@ requiredModalElements.forEach(elem => {
 console.log('  ✅ 1.3 Modal #modal-izin-asatidz memiliki 4 tab pane, form lengkap, dan badge counter');
 
 // 1.4 Script loader
-assert(appHtml.includes('src="js/izin-asatidz.js?v=1"'), 'Script js/izin-asatidz.js?v=1 harus dimuat di app.html');
-assert(appHtml.includes('src="js/tahfidz.js?v=32"'), 'Versi js/tahfidz.js harus dibump ke v=32 di app.html');
+assert(appHtml.includes('src="js/izin-asatidz.js?v=1"'), 'Script js/izin-asatidz.js?v=1 harus dimuat di admin/index.html');
+assert(appHtml.includes('src="js/tahfidz.js?v=32"'), 'Versi js/tahfidz.js harus dibump ke v=32 di admin/index.html');
 console.log('  ✅ 1.4 Script loader js/izin-asatidz.js terpasang dan versi tahfidz.js ter-bump');
 
 // ============================================================================

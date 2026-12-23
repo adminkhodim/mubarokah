@@ -5,7 +5,7 @@
  * 1. Endpoint backend auth.parent.loginWithNis di legacy/02_Auth_RBAC.gs & legacy/Code.gs
  * 2. Method client ASNAuthAPI.loginParentWithNis di js/auth.js
  * 3. Tab controllers switchParentAuthTab & switchAdminAuthTab di js/auth.js
- * 4. Komponen UI Modal di app.html & index.html:
+ * 4. Komponen UI Modal di admin/index.html & index.html:
  *    - Segmented Tab di modal-auth-parent (Masuk Cepat NIS & PIN vs Google / Email OTP)
  *    - Segmented Tab di modal-auth-admin (1-Klik Google vs Email OTP)
  *    - Pintu Khidmat Pengasuh
@@ -37,7 +37,7 @@ assert(authJsContent.includes('switchAdminAuthTab(\'google\')'), 'openAdminAuthM
 assert(authJsContent.includes('switchParentAuthTab(\'nis\')'), 'openParentAuthModal harus mereset tab wali ke Masuk Cepat NIS & PIN');
 console.log('  ✅ 2. Client API js/auth.js mendukung login NIS & segmented tab switcher');
 
-// 3. Verifikasi UI di app.html & index.html
+// 3. Verifikasi UI di admin/index.html & index.html
 function verifyHtml(filePath, label) {
     const content = fs.readFileSync(filePath, 'utf8');
     assert(content.includes('id="tab-btn-parent-nis"'), `${label} harus memuat tab tombol Masuk Cepat NIS`);
@@ -49,9 +49,9 @@ function verifyHtml(filePath, label) {
     assert(content.includes('PPTQ Roudlotul Mubarokah Demak'), `${label} harus memuat identitas tenant PPTQ Roudlotul Mubarokah Demak`);
 }
 
-verifyHtml(path.resolve(__dirname, '../app.html'), 'app.html');
+verifyHtml(path.resolve(__dirname, '../admin/index.html'), 'admin/index.html');
 verifyHtml(path.resolve(__dirname, '../index.html'), 'index.html');
-console.log('  ✅ 3. UI Modal di app.html & index.html memuat segmented control Asnawiyyah secara presisi');
+console.log('  ✅ 3. UI Modal di admin/index.html & index.html memuat segmented control Asnawiyyah secara presisi');
 
 // 4. Verifikasi Penegakan Autentikasi Asnawiyyah pada Rute Portal /admin & /administrator
 const mainJsPath = path.resolve(__dirname, '../js/main.js');

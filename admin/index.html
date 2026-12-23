@@ -8164,7 +8164,7 @@
         <div id="page-admin" class="tab-content hidden h-screen w-full">
 
             <!-- Admin Dashboard Layout Wrapper -->
-            <div class="flex h-screen w-full bg-slate-50 overflow-hidden text-slate-800 font-sans">
+            <div class="flex h-screen w-full bg-slate-50 dark:bg-[#0b131e] overflow-hidden text-slate-800 dark:text-slate-100 font-sans">
 
                 <!-- Sidebar (Desktop Drawer, Hidden on Mobile) -->
                 <aside id="admin-sidebar"
@@ -8739,7 +8739,7 @@
 
                             <!-- Quick Button: Visit Public Web -->
                             <button type="button" onclick="window.location.href='/'"
-                                class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-750 text-slate-700 dark:text-slate-200 text-xs font-semibold transition active:scale-95"
+                                class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold transition active:scale-95"
                                 title="Buka Portal Website Publik">
                                 <i
                                     class="fa-solid fa-arrow-up-right-from-square text-emerald-600 dark:text-emerald-400 text-xs"></i>
@@ -8749,14 +8749,14 @@
                             <!-- Quick Button: Dark Mode Toggle -->
                             <button type="button"
                                 onclick="toggleDarkMode(!document.documentElement.classList.contains('dark'))"
-                                class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-750 flex items-center justify-center text-slate-600 dark:text-slate-300 text-xs transition active:scale-95"
+                                class="w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 flex items-center justify-center text-slate-600 dark:text-slate-300 text-xs transition active:scale-95"
                                 title="Ganti Mode Terang / Gelap">
                                 <i class="fa-solid fa-circle-half-stroke text-amber-500 dark:text-indigo-400"></i>
                             </button>
 
                             <!-- Quick Button: Notification Shortcut -->
                             <button type="button" onclick="showAdminView('notifikasi')"
-                                class="relative w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-750 flex items-center justify-center text-slate-600 dark:text-slate-300 text-xs transition active:scale-95"
+                                class="relative w-8 h-8 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 flex items-center justify-center text-slate-600 dark:text-slate-300 text-xs transition active:scale-95"
                                 title="Broadcast & Notifikasi">
                                 <i class="fa-solid fa-bell"></i>
                                 <span
@@ -8876,7 +8876,7 @@
                                 <div id="admin-hub-welcome-banner" class="hidden" style="display: none !important;">
                                     <span id="admin-hub-welcome-badge"></span>
                                     <span id="admin-hub-role-tier-badge"></span>
-                                    <span id="admin-hub-notice-count-badge"></span>
+                                    <span id="admin-hub-banner-notice-count-badge"></span>
                                     <h3 id="admin-hub-welcome-title"></h3>
                                     <span id="super-admin-db-status"></span>
                                     <span id="super-admin-db-latency"></span>
@@ -9278,7 +9278,7 @@
                                             class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
                                             <div class="flex items-center space-x-2">
                                                 <div
-                                                    class="w-6 h-6 rounded-lg bg-cyan-50 text-cyan-700 flex items-center justify-center text-xs font-bold shadow-xs">
+                                                    class="w-6 h-6 rounded-lg bg-cyan-50 dark:bg-cyan-950/50 text-cyan-700 dark:text-cyan-300 flex items-center justify-center text-xs font-bold shadow-xs">
                                                     <i class="fa-solid fa-graduation-cap"></i>
                                                 </div>
                                                 <h4
@@ -9292,19 +9292,19 @@
                                         <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-3 md:gap-4">
                                             <!-- Data Santri (Master Data) -->
                                             <div data-admin-module="santri" onclick="showAdminView('santri')"
-                                                class="bg-white hover:bg-cyan-50/60 p-4 rounded-2xl border border-slate-100 hover:border-cyan-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-cyan-50/60 dark:hover:bg-cyan-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-cyan-300 dark:hover:border-cyan-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-cyan-50 text-cyan-700 group-hover:bg-cyan-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-cyan-50 dark:bg-cyan-950/50 text-cyan-700 dark:text-cyan-300 group-hover:bg-cyan-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-id-card-clip"></i>
                                                     </div>
                                                     <span id="admin-hub-santri-count"
-                                                        class="text-[9px] font-extrabold bg-cyan-100 text-cyan-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-cyan-100 dark:bg-cyan-950/60 text-cyan-800 dark:text-cyan-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Santri</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-cyan-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-cyan-700 dark:group-hover:text-cyan-400 transition">
                                                         Data Santri</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Master
                                                         santri, NIS, & status.</p>
@@ -9313,19 +9313,19 @@
 
                                             <!-- Tahfidz Al-Qur'an -->
                                             <div data-admin-module="tahfidz" onclick="showAdminView('tahfidz')"
-                                                class="bg-white hover:bg-emerald-50/60 p-4 rounded-2xl border border-slate-100 hover:border-emerald-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-emerald-50/60 dark:hover:bg-emerald-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-emerald-300 dark:hover:border-emerald-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-book-quran"></i>
                                                     </div>
                                                     <span id="admin-hub-tahfidz-count"
-                                                        class="text-[9px] font-extrabold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md uppercase">30
+                                                        class="text-[9px] font-extrabold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-md uppercase">30
                                                         Juz</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-emerald-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition">
                                                         Tahfidz Qur'an</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">
                                                         Mutaba'ah & setoran juz.</p>
@@ -9334,19 +9334,19 @@
 
                                             <!-- TPQ Yanbu'a -->
                                             <div data-admin-module="tpq" onclick="showAdminView('tpq')"
-                                                class="bg-white hover:bg-teal-50/60 p-4 rounded-2xl border border-slate-100 hover:border-teal-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-teal-50/60 dark:hover:bg-teal-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-teal-300 dark:hover:border-teal-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-teal-50 text-teal-700 group-hover:bg-teal-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-teal-50 dark:bg-teal-950/50 text-teal-700 dark:text-teal-300 group-hover:bg-teal-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-book-open-reader"></i>
                                                     </div>
                                                     <span
-                                                        class="text-[9px] font-extrabold bg-teal-100 text-teal-800 px-2 py-0.5 rounded-md uppercase">Jilid
+                                                        class="text-[9px] font-extrabold bg-teal-100 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 px-2 py-0.5 rounded-md uppercase">Jilid
                                                         1-7</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-teal-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-teal-700 dark:group-hover:text-teal-400 transition">
                                                         TPQ Yanbu'a</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">
                                                         Bimbingan jilid & tahsin.</p>
@@ -9355,18 +9355,18 @@
 
                                             <!-- Sorogan Al-Qur'an -->
                                             <div data-admin-module="sorogan" onclick="showAdminView('sorogan')"
-                                                class="bg-white hover:bg-sky-50/60 p-4 rounded-2xl border border-slate-100 hover:border-sky-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-sky-50/60 dark:hover:bg-sky-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-sky-300 dark:hover:border-sky-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-sky-50 text-sky-700 group-hover:bg-sky-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-sky-50 dark:bg-sky-950/50 text-sky-700 dark:text-sky-300 group-hover:bg-sky-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-book-bookmark"></i>
                                                     </div>
                                                     <span
-                                                        class="text-[9px] font-extrabold bg-sky-100 text-sky-800 px-2 py-0.5 rounded-md uppercase">Binnazhar</span>
+                                                        class="text-[9px] font-extrabold bg-sky-100 dark:bg-sky-950/60 text-sky-800 dark:text-sky-300 px-2 py-0.5 rounded-md uppercase">Binnazhar</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-sky-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-sky-700 dark:group-hover:text-sky-400 transition">
                                                         Sorogan Qur'an</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Simakan
                                                         mushaf besar.</p>
@@ -9375,19 +9375,19 @@
 
                                             <!-- Madrasah Diniyah -->
                                             <div data-admin-module="madin" onclick="showAdminView('madin')"
-                                                class="bg-white hover:bg-indigo-50/60 p-4 rounded-2xl border border-slate-100 hover:border-indigo-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-indigo-50/60 dark:hover:bg-indigo-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-indigo-300 dark:hover:border-indigo-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-indigo-50 text-indigo-700 group-hover:bg-indigo-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 group-hover:bg-indigo-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-graduation-cap"></i>
                                                     </div>
                                                     <span
-                                                        class="text-[9px] font-extrabold bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded-md uppercase">Kelas
+                                                        class="text-[9px] font-extrabold bg-indigo-100 dark:bg-indigo-950/60 text-indigo-800 dark:text-indigo-300 px-2 py-0.5 rounded-md uppercase">Kelas
                                                         & Kitab</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-indigo-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-indigo-700 dark:group-hover:text-indigo-400 transition">
                                                         Madrasah Diniyah</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">
                                                         Presensi kelas, jurnal & rapor.</p>
@@ -9396,19 +9396,19 @@
 
                                             <!-- Presensi Kegiatan Santri -->
                                             <div data-admin-module="presensi" onclick="showAdminView('presensi')"
-                                                class="bg-white hover:bg-emerald-50/60 p-4 rounded-2xl border border-slate-100 hover:border-emerald-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-emerald-50/60 dark:hover:bg-emerald-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-emerald-300 dark:hover:border-emerald-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-clipboard-user"></i>
                                                     </div>
                                                     <span
-                                                        class="text-[9px] font-extrabold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md uppercase">Live
+                                                        class="text-[9px] font-extrabold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-md uppercase">Live
                                                         & QR</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-emerald-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition">
                                                         Presensi Kegiatan</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Absensi
                                                         shalat & kajian.</p>
@@ -9419,19 +9419,19 @@
 
                                             <!-- Data Pendaftaran PPDB -->
                                             <div data-admin-module="ppdb" onclick="showAdminView('ppdb')"
-                                                class="bg-white hover:bg-blue-50/60 p-4 rounded-2xl border border-slate-100 hover:border-blue-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-blue-50/60 dark:hover:bg-blue-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-blue-300 dark:hover:border-blue-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-blue-50 text-blue-700 group-hover:bg-blue-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 group-hover:bg-blue-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-user-graduate"></i>
                                                     </div>
                                                     <span id="admin-hub-ppdb-count"
-                                                        class="text-[9px] font-extrabold bg-blue-100 text-blue-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-blue-100 dark:bg-blue-950/60 text-blue-800 dark:text-blue-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Pendaftar</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-blue-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-blue-700 dark:group-hover:text-blue-400 transition">
                                                         Pendaftar PPDB</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Pantau
                                                         calon santri baru.</p>
@@ -9440,19 +9440,19 @@
 
                                             <!-- Manajemen Program Pesantren -->
                                             <div data-admin-module="program" onclick="showAdminView('program')"
-                                                class="bg-white hover:bg-emerald-50/60 p-4 rounded-2xl border border-slate-100 hover:border-emerald-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-emerald-50/60 dark:hover:bg-emerald-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-emerald-300 dark:hover:border-emerald-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-graduation-cap"></i>
                                                     </div>
                                                     <span id="admin-hub-program-count"
-                                                        class="text-[9px] font-extrabold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Program</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-emerald-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition">
                                                         Program Santri</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Kelola
                                                         program unggulan.</p>
@@ -9462,19 +9462,19 @@
                                             <!-- Unit Kegiatan Santri (UKS) -->
                                             <div data-admin-module="unit-kegiatan"
                                                 onclick="showAdminView('unit-kegiatan')"
-                                                class="bg-white hover:bg-teal-50/60 p-4 rounded-2xl border border-slate-100 hover:border-teal-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-teal-50/60 dark:hover:bg-teal-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-teal-300 dark:hover:border-teal-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-teal-50 text-teal-700 group-hover:bg-teal-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-teal-50 dark:bg-teal-950/50 text-teal-700 dark:text-teal-300 group-hover:bg-teal-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-people-roof"></i>
                                                     </div>
                                                     <span id="admin-hub-unit-kegiatan-count"
-                                                        class="text-[9px] font-extrabold bg-teal-100 text-teal-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-teal-100 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Unit</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-teal-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-teal-700 dark:group-hover:text-teal-400 transition">
                                                         Unit Kegiatan (UKS)</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">
                                                         Ekstrakurikuler & minat bakat.</p>
@@ -9484,19 +9484,19 @@
                                             <!-- Jadwal Kegiatan Santri -->
                                             <div data-admin-module="jadwal-kegiatan"
                                                 onclick="showAdminView('jadwal-kegiatan')"
-                                                class="bg-white hover:bg-emerald-50/60 p-4 rounded-2xl border border-slate-100 hover:border-emerald-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-emerald-50/60 dark:hover:bg-emerald-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-emerald-300 dark:hover:border-emerald-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-calendar-check"></i>
                                                     </div>
                                                     <span id="admin-hub-jadwal-kegiatan-count"
-                                                        class="text-[9px] font-extrabold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md uppercase">25
+                                                        class="text-[9px] font-extrabold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-md uppercase">25
                                                         Agenda</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-emerald-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition">
                                                         Jadwal Kegiatan</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Agenda
                                                         harian, mingguan, & event.</p>
@@ -9505,19 +9505,19 @@
 
                                             <!-- Rekap Alumni -->
                                             <div data-admin-module="alumni" onclick="showAdminView('alumni')"
-                                                class="bg-white hover:bg-emerald-50/60 p-4 rounded-2xl border border-slate-100 hover:border-emerald-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-emerald-50/60 dark:hover:bg-emerald-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-emerald-300 dark:hover:border-emerald-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-user-graduate"></i>
                                                     </div>
                                                     <span id="admin-hub-alumni-count"
-                                                        class="text-[9px] font-extrabold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Alumni</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-emerald-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition">
                                                         Rekap Alumni</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">
                                                         Direktori & database alumni.</p>
@@ -9532,7 +9532,7 @@
                                             class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
                                             <div class="flex items-center space-x-2">
                                                 <div
-                                                    class="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center text-xs font-bold shadow-xs">
+                                                    class="w-6 h-6 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-xs font-bold shadow-xs">
                                                     <i class="fa-solid fa-cash-register"></i>
                                                 </div>
                                                 <h4
@@ -9547,7 +9547,7 @@
                                             <!-- Kasir Cepat (POS) -->
                                             <div data-admin-module="keuangan"
                                                 onclick="showAdminView('keuangan'); if(typeof switchKeuanganTab === 'function') switchKeuanganTab('pos');"
-                                                class="bg-white hover:bg-emerald-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-emerald-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-emerald-50/60 dark:hover:bg-emerald-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-emerald-300 dark:hover:border-emerald-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9558,7 +9558,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-emerald-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition">
                                                         Kasir POS</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Bayar
                                                         SPP loket.</p>
@@ -9568,7 +9568,7 @@
                                             <!-- Tagihan Santri -->
                                             <div data-admin-module="keuangan"
                                                 onclick="showAdminView('keuangan'); if(typeof switchKeuanganTab === 'function') switchKeuanganTab('tagihan');"
-                                                class="bg-white hover:bg-amber-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-amber-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-amber-50/60 dark:hover:bg-amber-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-amber-300 dark:hover:border-amber-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-amber-50 text-amber-700 group-hover:bg-amber-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9579,7 +9579,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-amber-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-amber-700 dark:group-hover:text-amber-400 transition">
                                                         Tagihan Santri</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Piutang
                                                         & bulanan.</p>
@@ -9589,7 +9589,7 @@
                                             <!-- Verifikasi Transfer -->
                                             <div data-admin-module="keuangan"
                                                 onclick="showAdminView('keuangan'); if(typeof switchKeuanganTab === 'function') switchKeuanganTab('verifikasi');"
-                                                class="bg-white hover:bg-cyan-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-cyan-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-cyan-50/60 dark:hover:bg-cyan-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-cyan-300 dark:hover:border-cyan-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-cyan-50 text-cyan-700 group-hover:bg-cyan-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9600,7 +9600,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-cyan-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-cyan-700 dark:group-hover:text-cyan-400 transition">
                                                         Verifikasi Bayar</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Cek
                                                         mutasi bank wali.</p>
@@ -9610,7 +9610,7 @@
                                             <!-- WhatsApp Billing -->
                                             <div data-admin-module="keuangan"
                                                 onclick="showAdminView('keuangan'); if(typeof switchKeuanganTab === 'function') switchKeuanganTab('broadcast');"
-                                                class="bg-white hover:bg-emerald-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-emerald-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-emerald-50/60 dark:hover:bg-emerald-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-emerald-300 dark:hover:border-emerald-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9622,7 +9622,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-emerald-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition">
                                                         WA Billing</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">
                                                         Pengingat tagihan.</p>
@@ -9632,7 +9632,7 @@
                                             <!-- Uang Saku & Tabungan -->
                                             <div data-admin-module="keuangan"
                                                 onclick="showAdminView('keuangan'); if(typeof switchKeuanganTab === 'function') switchKeuanganTab('tabungan');"
-                                                class="bg-white hover:bg-amber-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-amber-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-amber-50/60 dark:hover:bg-amber-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-amber-300 dark:hover:border-amber-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-amber-50 text-amber-700 group-hover:bg-amber-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9643,7 +9643,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-amber-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-amber-700 dark:group-hover:text-amber-400 transition">
                                                         Uang Saku</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Dompet
                                                         saku santri.</p>
@@ -9653,7 +9653,7 @@
                                             <!-- Kantin Cashless -->
                                             <div data-admin-module="keuangan"
                                                 onclick="showAdminView('keuangan'); if(typeof switchKeuanganTab === 'function') switchKeuanganTab('kantin');"
-                                                class="bg-white hover:bg-indigo-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-indigo-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-indigo-50/60 dark:hover:bg-indigo-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-indigo-300 dark:hover:border-indigo-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-indigo-50 text-indigo-700 group-hover:bg-indigo-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9664,7 +9664,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-indigo-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-indigo-700 dark:group-hover:text-indigo-400 transition">
                                                         Kantin Cashless</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">POS
                                                         belanja non-tunai.</p>
@@ -9679,7 +9679,7 @@
                                             class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
                                             <div class="flex items-center space-x-2">
                                                 <div
-                                                    class="w-6 h-6 rounded-lg bg-teal-50 text-teal-700 flex items-center justify-center text-xs font-bold shadow-xs">
+                                                    class="w-6 h-6 rounded-lg bg-teal-50 dark:bg-teal-950/50 text-teal-700 dark:text-teal-300 flex items-center justify-center text-xs font-bold shadow-xs">
                                                     <i class="fa-solid fa-scale-balanced"></i>
                                                 </div>
                                                 <h4
@@ -9694,7 +9694,7 @@
                                             <!-- Buku Kas Transaksi (Masuk & Keluar) -->
                                             <div data-admin-module="akuntansi"
                                                 onclick="showAdminView('akuntansi'); if(typeof switchAkuntansiTab === 'function') switchAkuntansiTab('transaksi');"
-                                                class="bg-white hover:bg-blue-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-blue-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-blue-50/60 dark:hover:bg-blue-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-blue-300 dark:hover:border-blue-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-blue-50 text-blue-700 group-hover:bg-blue-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9706,7 +9706,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-blue-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-blue-700 dark:group-hover:text-blue-400 transition">
                                                         Buku Kas Transaksi</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Arus
                                                         masuk & kas keluar.</p>
@@ -9716,7 +9716,7 @@
                                             <!-- Tutup Kasir Harian -->
                                             <div data-admin-module="akuntansi"
                                                 onclick="showAdminView('akuntansi'); if(typeof switchAkuntansiTab === 'function') switchAkuntansiTab('tutup-kasir');"
-                                                class="bg-white hover:bg-amber-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-amber-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-amber-50/60 dark:hover:bg-amber-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-amber-300 dark:hover:border-amber-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-amber-50 text-amber-700 group-hover:bg-amber-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9727,7 +9727,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-amber-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-amber-700 dark:group-hover:text-amber-400 transition">
                                                         Tutup Kasir Harian</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">
                                                         Rekonsiliasi kas fisik.</p>
@@ -9737,7 +9737,7 @@
                                             <!-- Laporan Arus Kas & Neraca -->
                                             <div data-admin-module="akuntansi"
                                                 onclick="showAdminView('akuntansi'); if(typeof switchAkuntansiTab === 'function') switchAkuntansiTab('laporan');"
-                                                class="bg-white hover:bg-indigo-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-indigo-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-indigo-50/60 dark:hover:bg-indigo-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-indigo-300 dark:hover:border-indigo-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-indigo-50 text-indigo-700 group-hover:bg-indigo-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9748,7 +9748,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-indigo-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-indigo-700 dark:group-hover:text-indigo-400 transition">
                                                         Arus Kas & Neraca</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Laporan
                                                         periode & laba rugi.</p>
@@ -9758,7 +9758,7 @@
                                             <!-- Executive Analytics -->
                                             <div data-admin-module="akuntansi"
                                                 onclick="showAdminView('akuntansi'); if(typeof switchAkuntansiTab === 'function') switchAkuntansiTab('analytics');"
-                                                class="bg-white hover:bg-purple-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-purple-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-purple-50/60 dark:hover:bg-purple-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-purple-300 dark:hover:border-purple-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-purple-50 text-purple-700 group-hover:bg-purple-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9769,7 +9769,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-purple-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-purple-700 dark:group-hover:text-purple-400 transition">
                                                         Analitik Finansial</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Aging
                                                         piutang & runway.</p>
@@ -9779,7 +9779,7 @@
                                             <!-- Master Tarif Biaya -->
                                             <div data-admin-module="akuntansi"
                                                 onclick="showAdminView('akuntansi'); if(typeof switchAkuntansiTab === 'function') switchAkuntansiTab('tarif');"
-                                                class="bg-white hover:bg-teal-50/60 p-3.5 rounded-2xl border border-slate-100 hover:border-teal-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-teal-50/60 dark:hover:bg-teal-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-teal-300 dark:hover:border-teal-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-2.5 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
                                                         class="w-10 h-10 bg-teal-50 text-teal-700 group-hover:bg-teal-700 group-hover:text-white rounded-xl flex items-center justify-center text-base shadow-sm transition-all duration-300">
@@ -9790,7 +9790,7 @@
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs font-bold text-slate-800 group-hover:text-teal-700 transition">
+                                                        class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-teal-700 dark:group-hover:text-teal-400 transition">
                                                         Master Tarif Biaya</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Pos &
                                                         skema pembayaran.</p>
@@ -9805,7 +9805,7 @@
                                             class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
                                             <div class="flex items-center space-x-2">
                                                 <div
-                                                    class="w-6 h-6 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center text-xs font-bold shadow-xs">
+                                                    class="w-6 h-6 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 flex items-center justify-center text-xs font-bold shadow-xs">
                                                     <i class="fa-solid fa-users-gear"></i>
                                                 </div>
                                                 <h4
@@ -9819,19 +9819,19 @@
                                         <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
                                             <!-- Manajemen Pengguna -->
                                             <div data-admin-module="users" onclick="showAdminView('users')"
-                                                class="bg-white hover:bg-emerald-50/60 p-4 rounded-2xl border border-slate-100 hover:border-emerald-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-emerald-50/60 dark:hover:bg-emerald-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-emerald-300 dark:hover:border-emerald-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 group-hover:bg-emerald-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-users-gear"></i>
                                                     </div>
                                                     <span id="admin-hub-users-count"
-                                                        class="text-[9px] font-extrabold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Pengguna</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-emerald-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition">
                                                         Manajemen Pengguna</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Akun
                                                         wali santri, admin & peran.</p>
@@ -9840,19 +9840,19 @@
 
                                             <!-- Manajemen Peran (Role) -->
                                             <div data-admin-module="roles" onclick="showAdminView('roles')"
-                                                class="bg-white hover:bg-purple-50/60 p-4 rounded-2xl border border-slate-100 hover:border-purple-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-purple-50/60 dark:hover:bg-purple-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-purple-300 dark:hover:border-purple-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-purple-50 text-purple-700 group-hover:bg-purple-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-purple-50 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 group-hover:bg-purple-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-shield-halved"></i>
                                                     </div>
                                                     <span
-                                                        class="text-[9px] font-extrabold bg-purple-100 text-purple-800 px-2 py-0.5 rounded-md uppercase">Super
+                                                        class="text-[9px] font-extrabold bg-purple-100 dark:bg-purple-950/60 text-purple-800 dark:text-purple-300 px-2 py-0.5 rounded-md uppercase">Super
                                                         Admin</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-purple-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-purple-700 dark:group-hover:text-purple-400 transition">
                                                         Manajemen Peran (Role)</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Matriks
                                                         otoritas & hak akses.</p>
@@ -9861,19 +9861,19 @@
 
                                             <!-- Data Pegawai & Asatidz -->
                                             <div data-admin-module="pegawai" onclick="showAdminView('pegawai')"
-                                                class="bg-white hover:bg-indigo-50/60 p-4 rounded-2xl border border-slate-100 hover:border-indigo-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-indigo-50/60 dark:hover:bg-indigo-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-indigo-300 dark:hover:border-indigo-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-indigo-50 text-indigo-700 group-hover:bg-indigo-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 group-hover:bg-indigo-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-user-tie"></i>
                                                     </div>
                                                     <span id="admin-hub-pegawai-count"
-                                                        class="text-[9px] font-extrabold bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-indigo-100 dark:bg-indigo-950/60 text-indigo-800 dark:text-indigo-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Pegawai</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-indigo-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-indigo-700 dark:group-hover:text-indigo-400 transition">
                                                         Data Pegawai & Asatidz</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Kelola
                                                         asatidz, muhafiz & NIP.</p>
@@ -9888,7 +9888,7 @@
                                             class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
                                             <div class="flex items-center space-x-2">
                                                 <div
-                                                    class="w-6 h-6 rounded-lg bg-purple-50 text-purple-700 flex items-center justify-center text-xs font-bold shadow-xs">
+                                                    class="w-6 h-6 rounded-lg bg-purple-50 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 flex items-center justify-center text-xs font-bold shadow-xs">
                                                     <i class="fa-solid fa-newspaper"></i>
                                                 </div>
                                                 <h4
@@ -9902,19 +9902,19 @@
                                         <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
                                             <!-- Manajemen Berita -->
                                             <div data-admin-module="berita" onclick="showAdminView('berita')"
-                                                class="bg-white hover:bg-brand-50/60 p-4 rounded-2xl border border-slate-100 hover:border-brand-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-brand-50/60 dark:hover:bg-brand-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-brand-300 dark:hover:border-brand-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-brand-50 text-brand-700 group-hover:bg-brand-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-brand-50 dark:bg-brand-950/50 text-brand-700 dark:text-brand-300 group-hover:bg-brand-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-newspaper"></i>
                                                     </div>
                                                     <span id="admin-hub-news-count"
-                                                        class="text-[9px] font-extrabold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Berita</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-brand-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-brand-700 dark:group-hover:text-brand-400 transition">
                                                         Manajemen Berita</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Tambah,
                                                         edit & publikasi warta.</p>
@@ -9923,19 +9923,19 @@
 
                                             <!-- Banner Slider -->
                                             <div data-admin-module="banner" onclick="showAdminView('banner')"
-                                                class="bg-white hover:bg-amber-50/60 p-4 rounded-2xl border border-slate-100 hover:border-amber-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-amber-50/60 dark:hover:bg-amber-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-amber-300 dark:hover:border-amber-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-amber-50 text-amber-700 group-hover:bg-amber-600 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 group-hover:bg-amber-600 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-images"></i>
                                                     </div>
                                                     <span id="admin-hub-banner-count"
-                                                        class="text-[9px] font-extrabold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Aktif</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-amber-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-amber-700 dark:group-hover:text-amber-400 transition">
                                                         Banner Slider</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Slide
                                                         gambar promosi rasio 3:1.</p>
@@ -9944,19 +9944,19 @@
 
                                             <!-- Manajemen Galeri -->
                                             <div data-admin-module="galeri" onclick="showAdminView('galeri')"
-                                                class="bg-white hover:bg-purple-50/60 p-4 rounded-2xl border border-slate-100 hover:border-purple-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-purple-50/60 dark:hover:bg-purple-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-purple-300 dark:hover:border-purple-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-purple-50 text-purple-700 group-hover:bg-purple-600 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-purple-50 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 group-hover:bg-purple-600 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-camera-retro"></i>
                                                     </div>
                                                     <span id="admin-hub-galeri-count"
-                                                        class="text-[9px] font-extrabold bg-purple-100 text-purple-800 px-2 py-0.5 rounded-md uppercase">0
+                                                        class="text-[9px] font-extrabold bg-purple-100 dark:bg-purple-950/60 text-purple-800 dark:text-purple-300 px-2 py-0.5 rounded-md uppercase">0
                                                         Foto</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-purple-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-purple-700 dark:group-hover:text-purple-400 transition">
                                                         Manajemen Galeri</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">
                                                         Dokumentasi & album foto.</p>
@@ -9965,18 +9965,18 @@
 
                                             <!-- Manajemen Notifikasi -->
                                             <div data-admin-module="notifikasi" onclick="showAdminView('notifikasi')"
-                                                class="bg-white hover:bg-rose-50/60 p-4 rounded-2xl border border-slate-100 hover:border-rose-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-rose-50/60 dark:hover:bg-rose-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-rose-300 dark:hover:border-rose-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-rose-50 text-rose-700 group-hover:bg-rose-600 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-rose-50 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300 group-hover:bg-rose-600 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-bell"></i>
                                                     </div>
                                                     <span id="admin-hub-notifikasi-count"
-                                                        class="text-[9px] font-extrabold bg-rose-100 text-rose-800 px-2 py-0.5 rounded-md uppercase">Broadcast</span>
+                                                        class="text-[9px] font-extrabold bg-rose-100 dark:bg-rose-950/60 text-rose-800 dark:text-rose-300 px-2 py-0.5 rounded-md uppercase">Broadcast</span>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-rose-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-rose-700 dark:group-hover:text-rose-400 transition">
                                                         Notifikasi Broadcast</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Kirim
                                                         pengumuman ke wali & santri.</p>
@@ -9991,7 +9991,7 @@
                                             class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
                                             <div class="flex items-center space-x-2">
                                                 <div
-                                                    class="w-6 h-6 rounded-lg bg-indigo-50 text-indigo-700 flex items-center justify-center text-xs font-bold shadow-xs">
+                                                    class="w-6 h-6 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 flex items-center justify-center text-xs font-bold shadow-xs">
                                                     <i class="fa-solid fa-building-columns"></i>
                                                 </div>
                                                 <h4
@@ -10006,16 +10006,16 @@
                                             <!-- Profil & Kepengurusan -->
                                             <div data-admin-module="profil-lembaga"
                                                 onclick="showAdminView('profil-lembaga')"
-                                                class="bg-white hover:bg-indigo-50/60 p-4 rounded-2xl border border-slate-100 hover:border-indigo-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-indigo-50/60 dark:hover:bg-indigo-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-indigo-300 dark:hover:border-indigo-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-indigo-50 text-indigo-700 group-hover:bg-indigo-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 group-hover:bg-indigo-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-building-columns"></i>
                                                     </div>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-indigo-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-indigo-700 dark:group-hover:text-indigo-400 transition">
                                                         Profil & Kepengurusan</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Nama
                                                         pesantren, sejarah, visi misi & struktur.</p>
@@ -10024,16 +10024,16 @@
 
                                             <!-- Tautan & Sosmed -->
                                             <div data-admin-module="pengaturan" onclick="showAdminView('pengaturan')"
-                                                class="bg-white hover:bg-slate-50/60 p-4 rounded-2xl border border-slate-100 hover:border-slate-300 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
+                                                class="bg-white dark:bg-[#15202d] hover:bg-slate-50/60 dark:hover:bg-slate-950/30 p-4 rounded-2xl border border-slate-100 dark:border-[#253447] hover:border-slate-300 dark:hover:border-slate-700/70 shadow-sm hover:shadow transition cursor-pointer flex flex-col justify-between space-y-3 group active:scale-[0.98]">
                                                 <div class="flex justify-between items-start">
                                                     <div
-                                                        class="w-11 h-11 bg-slate-50 text-slate-700 group-hover:bg-slate-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
+                                                        class="w-11 h-11 bg-slate-50 dark:bg-slate-950/50 text-slate-700 dark:text-slate-300 group-hover:bg-slate-700 group-hover:text-white rounded-2xl flex items-center justify-center text-lg shadow-sm transition-all duration-300">
                                                         <i class="fa-solid fa-share-nodes"></i>
                                                     </div>
                                                 </div>
                                                 <div>
                                                     <h4
-                                                        class="text-xs md:text-sm font-bold text-slate-800 group-hover:text-slate-700 transition">
+                                                        class="text-xs md:text-sm font-bold text-slate-800 dark:text-slate-100 group-hover:text-slate-700 dark:group-hover:text-slate-400 transition">
                                                         Tautan & Sosmed</h4>
                                                     <p class="text-[10px] text-slate-400 mt-0.5 leading-relaxed">Tautan
                                                         video profil & sosial media resmi.</p>
@@ -10048,7 +10048,7 @@
                             <div id="admin-view-berita" class="hidden space-y-4">
                                 <!-- Header Sub-View -->
                                 <div
-                                    class="bg-white p-3.5 md:p-4 rounded-2xl shadow-sm border border-slate-100 flex items-center justify-between">
+                                    class="bg-white dark:bg-[#15202d] p-3.5 md:p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] flex items-center justify-between">
                                     <div class="flex items-center space-x-2.5">
                                         <button type="button" onclick="backFromAdminModule()"
                                             class="w-8 h-8 bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-[#1c2836] dark:hover:bg-[#253447] dark:text-slate-300 rounded-lg flex items-center justify-center transition active:scale-95 shrink-0"
@@ -10068,10 +10068,10 @@
 
                                 <!-- FORMULIR INPUT BERITA -->
                                 <section
-                                    class="bg-white p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 space-y-4">
-                                    <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
+                                    class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
+                                    <div class="flex items-center justify-between border-b border-slate-100 dark:border-[#253447] pb-2.5">
                                         <h3 id="admin-form-title"
-                                            class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center">
+                                            class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
                                             <i class="fa-solid fa-pen-to-square text-brand-700 mr-2"></i> Tambah Berita
                                             Baru
                                         </h3>
@@ -10086,19 +10086,19 @@
                                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                                             <div class="md:col-span-2">
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Judul
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Judul
                                                     Berita /
                                                     Artikel</label>
                                                 <input type="text" id="admin-news-judul" required
-                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white transition"
+                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition"
                                                     placeholder="Masukkan judul berita...">
                                             </div>
                                             <div>
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Kategori
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Kategori
                                                     Berita</label>
                                                 <select id="admin-news-kategori" required
-                                                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white transition">
+                                                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition">
                                                     <option value="Prestasi">Prestasi Santri</option>
                                                     <option value="Kegiatan">Kegiatan Pesantren</option>
                                                     <option value="Artikel">Artikel</option>
@@ -10111,34 +10111,34 @@
                                             </div>
                                             <div>
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Penulis
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Penulis
                                                     /
                                                     Sumber Redaksi</label>
                                                 <input type="text" id="admin-news-penulis" required
-                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white transition"
+                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition"
                                                     placeholder="Contoh: Humas Pesantren">
                                             </div>
                                             <div class="md:col-span-2">
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Upload
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Upload
                                                     Foto /
                                                     Gambar Dokumentasi</label>
                                                 <input type="file" id="admin-news-file" accept="image/*"
-                                                    class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-emerald-50 file:text-brand-700 hover:file:bg-emerald-100 border border-slate-200 rounded-xl cursor-pointer bg-slate-50 p-1 focus:outline-none">
+                                                    class="w-full text-xs text-slate-600 dark:text-slate-400 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-emerald-50 file:text-brand-700 hover:file:bg-emerald-100 border border-slate-200 dark:border-[#253447] rounded-xl cursor-pointer bg-slate-50 dark:bg-[#1c2836] p-1 focus:outline-none">
                                                 <p class="text-[10px] text-slate-400 mt-1">*Format: JPG, PNG, WEBP
                                                     (Maksimal 5MB)</p>
                                             </div>
                                             <div class="md:col-span-2">
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Ringkasan
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Ringkasan
                                                     Cuplikan (Headline & Card)</label>
                                                 <textarea id="admin-news-ringkasan" rows="2" required
-                                                    class="w-full px-4 py-2 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white transition"
+                                                    class="w-full px-4 py-2 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition"
                                                     placeholder="Tuliskan 1-2 kalimat rangkuman berita..."></textarea>
                                             </div>
                                             <div class="md:col-span-2">
                                                 <div class="flex flex-wrap items-center justify-between gap-1.5 mb-1.5">
-                                                    <label class="block text-[11px] font-bold text-slate-500 uppercase">
+                                                    <label class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase">
                                                         Isi Berita Lengkap
                                                     </label>
                                                     <!-- Mini Toolbar Editorial -->
@@ -10146,26 +10146,26 @@
                                                         class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl border border-slate-200/80 dark:border-slate-700/80">
                                                         <button type="button" onclick="applyNewsFormat('bold')"
                                                             title="Tebal / Bold (Ctrl+B)"
-                                                            class="px-2.5 py-1 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 rounded-lg transition shadow-xs flex items-center gap-1 active:scale-95">
+                                                            class="px-2.5 py-1 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-white dark:bg-[#15202d] dark:hover:bg-slate-700 rounded-lg transition shadow-xs flex items-center gap-1 active:scale-95">
                                                             <i
                                                                 class="fa-solid fa-bold text-slate-900 dark:text-white"></i>
                                                             <span class="text-[10px]">Tebal</span>
                                                         </button>
                                                         <button type="button" onclick="applyNewsFormat('italic')"
                                                             title="Miring / Italic (Ctrl+I)"
-                                                            class="px-2.5 py-1 text-xs font-medium italic text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 rounded-lg transition shadow-xs flex items-center gap-1 active:scale-95">
+                                                            class="px-2.5 py-1 text-xs font-medium italic text-slate-700 dark:text-slate-200 hover:bg-white dark:bg-[#15202d] dark:hover:bg-slate-700 rounded-lg transition shadow-xs flex items-center gap-1 active:scale-95">
                                                             <i class="fa-solid fa-italic"></i>
                                                             <span class="text-[10px]">Miring</span>
                                                         </button>
                                                         <button type="button" onclick="applyNewsFormat('heading')"
                                                             title="Sub-judul Bagian"
-                                                            class="px-2.5 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 rounded-lg transition shadow-xs flex items-center gap-1 active:scale-95">
+                                                            class="px-2.5 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-white dark:bg-[#15202d] dark:hover:bg-slate-700 rounded-lg transition shadow-xs flex items-center gap-1 active:scale-95">
                                                             <i class="fa-solid fa-heading text-[11px]"></i>
                                                             <span class="text-[10px]">Judul</span>
                                                         </button>
                                                         <button type="button" onclick="applyNewsFormat('list')"
                                                             title="Daftar Poin / Bullet List"
-                                                            class="px-2.5 py-1 text-xs text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 rounded-lg transition shadow-xs flex items-center gap-1 active:scale-95">
+                                                            class="px-2.5 py-1 text-xs text-slate-700 dark:text-slate-200 hover:bg-white dark:bg-[#15202d] dark:hover:bg-slate-700 rounded-lg transition shadow-xs flex items-center gap-1 active:scale-95">
                                                             <i class="fa-solid fa-list-ul text-[11px]"></i>
                                                             <span class="text-[10px]">Poin</span>
                                                         </button>
@@ -10185,7 +10185,7 @@
 
                                                 <!-- Textarea Input Utama -->
                                                 <textarea id="admin-news-isi" rows="6" required
-                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white transition leading-relaxed font-sans"
+                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-brand-700 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition leading-relaxed font-sans"
                                                     placeholder="Tuliskan isi lengkap artikel berita di sini...&#10;&#10;Tips: Blok kata lalu klik tombol [Tebal] atau tekan Ctrl+B untuk menebalkan teks warta."></textarea>
 
                                                 <!-- Wadah Live Preview (Default Tersembunyi) -->
@@ -10222,51 +10222,13 @@
                                     </form>
                                 </section>
 
-                                <!-- MANAJEMEN FOTO FASILITAS PESANTREN -->
-                                <section class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
-                                    <div class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-3">
-                                        <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
-                                            <i class="fa-solid fa-building-columns text-amber-500 mr-2"></i>
-                                            Manajemen Foto Fasilitas Pesantren
-                                        </h3>
-                                    </div>
-                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-3" src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?q=80&w=200&auto=format&fit=crop" alt="Ruang Kelas & Lab Digital" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Ruang Kelas & Lab Digital</p>
-                                                    <p id="admin-fasilitas-status-3" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 3)">
-                                            </label>
-                                        </div>
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-4" src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=200&auto=format&fit=crop" alt="Poskestren & Dapur Gizi" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Poskestren & Dapur Gizi</p>
-                                                    <p id="admin-fasilitas-status-4" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 4)">
-                                            </label>
-                                        </div>
-                                    </div>
-                                </section>
-
                                 <!-- DAFTAR BERITA TERBIT -->
                                 <section
-                                    class="bg-white p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 space-y-3">
+                                    class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-3">
                                     <div
                                         class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-2.5">
                                         <h3
-                                            class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center">
+                                            class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
                                             <i class="fa-solid fa-list-check text-brand-700 mr-2"></i> Daftar Berita
                                             Terbit
                                         </h3>
@@ -10284,7 +10246,7 @@
 
                                 <!-- Header Sub-View Banner -->
                                 <div
-                                    class="bg-white p-3.5 md:p-4 rounded-2xl shadow-sm border border-slate-100 flex items-center justify-between">
+                                    class="bg-white dark:bg-[#15202d] p-3.5 md:p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] flex items-center justify-between">
                                     <div class="flex items-center space-x-2.5">
                                         <button type="button" onclick="backFromAdminModule()"
                                             class="w-8 h-8 bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-[#1c2836] dark:hover:bg-[#253447] dark:text-slate-300 rounded-lg flex items-center justify-center transition active:scale-95 shrink-0"
@@ -10305,10 +10267,10 @@
 
                                 <!-- FORMULIR TAMBAH / EDIT BANNER -->
                                 <section
-                                    class="bg-white p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 space-y-4">
-                                    <div class="flex items-center justify-between border-b border-slate-100 pb-2.5">
+                                    class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
+                                    <div class="flex items-center justify-between border-b border-slate-100 dark:border-[#253447] pb-2.5">
                                         <h3 id="admin-banner-form-title"
-                                            class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center">
+                                            class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
                                             <i class="fa-solid fa-plus-circle text-amber-600 mr-2"></i> Tambah Banner
                                             Baru
                                         </h3>
@@ -10329,23 +10291,23 @@
                                             <!-- Nama / Label Banner -->
                                             <div class="md:col-span-2">
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Nama
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Nama
                                                     / Label
                                                     Banner (Pengenal)</label>
                                                 <input type="text" id="admin-banner-nama" required
-                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white transition"
+                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition"
                                                     placeholder="Contoh: Banner PPDB 2026/2027 Gelombang 2">
                                             </div>
 
                                             <!-- Upload Gambar Banner -->
                                             <div class="md:col-span-2 space-y-2">
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase">Upload
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase">Upload
                                                     Gambar Banner
                                                     (Rasio Ideal 3:1 / Ramping)</label>
                                                 <input type="file" id="admin-banner-file" accept="image/*"
                                                     onchange="previewBannerLive(event)"
-                                                    class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-amber-50 file:text-amber-800 hover:file:bg-amber-100 border border-slate-200 rounded-xl cursor-pointer bg-slate-50 p-1 focus:outline-none">
+                                                    class="w-full text-xs text-slate-600 dark:text-slate-400 file:mr-3 file:py-2 file:px-4 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-amber-50 file:text-amber-800 hover:file:bg-amber-100 border border-slate-200 dark:border-[#253447] rounded-xl cursor-pointer bg-slate-50 dark:bg-[#1c2836] p-1 focus:outline-none">
 
                                                 <!-- LIVE PREVIEW BANNER RASIO 3:1 -->
                                                 <div class="pt-1">
@@ -10354,7 +10316,7 @@
                                                         Preview
                                                         (Tampilan Beranda):</span>
                                                     <div
-                                                        class="w-full aspect-[3/1] rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 relative flex items-center justify-center">
+                                                        class="w-full aspect-[3/1] rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 dark:border-[#253447] relative flex items-center justify-center">
                                                         <img id="admin-banner-preview-img" src="" alt="Pratinjau Banner"
                                                             class="w-full h-full object-cover hidden">
                                                         <span id="admin-banner-preview-placeholder"
@@ -10368,12 +10330,12 @@
                                             <!-- Tipe Aksi Saat Banner Diklik -->
                                             <div>
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Aksi
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Aksi
                                                     Saat
                                                     Banner Diklik</label>
                                                 <select id="admin-banner-tipe-aksi"
                                                     onchange="toggleBannerActionInput(this.value)" required
-                                                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white transition">
+                                                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition">
                                                     <option value="tab">Buka Tab Internal Web</option>
                                                     <option value="url">Buka Tautan Luar / Eksternal</option>
                                                     <option value="none">Tidak Ada Aksi (Hanya Gambar)</option>
@@ -10383,12 +10345,12 @@
                                             <!-- Target Aksi (Dropdown Tab / URL Input) -->
                                             <div id="admin-banner-target-container">
                                                 <label id="admin-banner-target-label"
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Pilih
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Pilih
                                                     Tab
                                                     Tujuan</label>
                                                 <!-- Pilihan Tab -->
                                                 <select id="admin-banner-target-tab"
-                                                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white transition">
+                                                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition">
                                                     <option value="ppdb">Pendaftaran PPDB</option>
                                                     <option value="kabar">Berita Pesantren</option>
                                                     <option value="ibadah">Portal Ibadah</option>
@@ -10399,28 +10361,28 @@
                                                 </select>
                                                 <!-- Input URL Eksternal (Hidden Default) -->
                                                 <input type="url" id="admin-banner-target-url"
-                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white transition hidden"
+                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition hidden"
                                                     placeholder="https://wa.me/... atau link web lain">
                                             </div>
 
                                             <!-- Nomor Urutan Slide -->
                                             <div>
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Nomor
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Nomor
                                                     Urutan
                                                     Slide</label>
                                                 <input type="number" id="admin-banner-urutan" min="1" max="20" value="1"
                                                     required
-                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white transition">
+                                                    class="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition">
                                             </div>
 
                                             <!-- Status Banner -->
                                             <div>
                                                 <label
-                                                    class="block text-[11px] font-bold text-slate-500 uppercase mb-1">Status
+                                                    class="block text-[11px] font-bold text-slate-500 dark:text-slate-400 uppercase mb-1">Status
                                                     Publikasi</label>
                                                 <select id="admin-banner-status" required
-                                                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white transition">
+                                                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-[#253447] text-xs md:text-sm focus:ring-2 focus:ring-amber-500 focus:outline-none bg-slate-50 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition">
                                                     <option value="Aktif">Aktif (Tampil di Beranda)</option>
                                                     <option value="Nonaktif">Nonaktif (Disembunyikan)</option>
                                                 </select>
@@ -10437,51 +10399,13 @@
                                     </form>
                                 </section>
 
-                                <!-- MANAJEMEN FOTO FASILITAS PESANTREN -->
-                                <section class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
-                                    <div class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-3">
-                                        <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
-                                            <i class="fa-solid fa-building-columns text-amber-500 mr-2"></i>
-                                            Manajemen Foto Fasilitas Pesantren
-                                        </h3>
-                                    </div>
-                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-3" src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?q=80&w=200&auto=format&fit=crop" alt="Ruang Kelas & Lab Digital" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Ruang Kelas & Lab Digital</p>
-                                                    <p id="admin-fasilitas-status-3" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 3)">
-                                            </label>
-                                        </div>
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-4" src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=200&auto=format&fit=crop" alt="Poskestren & Dapur Gizi" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Poskestren & Dapur Gizi</p>
-                                                    <p id="admin-fasilitas-status-4" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 4)">
-                                            </label>
-                                        </div>
-                                    </div>
-                                </section>
-
                                 <!-- DAFTAR BANNER TERPASANG -->
                                 <section
-                                    class="bg-white p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 space-y-3">
+                                    class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-3">
                                     <div
                                         class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-2.5">
                                         <h3
-                                            class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center">
+                                            class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
                                             <i class="fa-solid fa-layer-group text-amber-600 mr-2"></i> Daftar Banner
                                             Slider Terpasang
                                         </h3>
@@ -10576,44 +10500,6 @@
                                             </button>
                                         </div>
                                     </form>
-                                </section>
-
-                                <!-- MANAJEMEN FOTO FASILITAS PESANTREN -->
-                                <section class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
-                                    <div class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-3">
-                                        <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
-                                            <i class="fa-solid fa-building-columns text-amber-500 mr-2"></i>
-                                            Manajemen Foto Fasilitas Pesantren
-                                        </h3>
-                                    </div>
-                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-3" src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?q=80&w=200&auto=format&fit=crop" alt="Ruang Kelas & Lab Digital" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Ruang Kelas & Lab Digital</p>
-                                                    <p id="admin-fasilitas-status-3" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 3)">
-                                            </label>
-                                        </div>
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-4" src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=200&auto=format&fit=crop" alt="Poskestren & Dapur Gizi" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Poskestren & Dapur Gizi</p>
-                                                    <p id="admin-fasilitas-status-4" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 4)">
-                                            </label>
-                                        </div>
-                                    </div>
                                 </section>
 
                                 <!-- Formulir Input Galeri -->
@@ -10727,44 +10613,6 @@
                                     </form>
                                 </section>
 
-                                <!-- MANAJEMEN FOTO FASILITAS PESANTREN -->
-                                <section class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
-                                    <div class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-3">
-                                        <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
-                                            <i class="fa-solid fa-building-columns text-amber-500 mr-2"></i>
-                                            Manajemen Foto Fasilitas Pesantren
-                                        </h3>
-                                    </div>
-                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-3" src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?q=80&w=200&auto=format&fit=crop" alt="Ruang Kelas & Lab Digital" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Ruang Kelas & Lab Digital</p>
-                                                    <p id="admin-fasilitas-status-3" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 3)">
-                                            </label>
-                                        </div>
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-4" src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=200&auto=format&fit=crop" alt="Poskestren & Dapur Gizi" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Poskestren & Dapur Gizi</p>
-                                                    <p id="admin-fasilitas-status-4" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 4)">
-                                            </label>
-                                        </div>
-                                    </div>
-                                </section>
-
                                 <!-- Daftar Galeri -->
                                 <section
                                     class="bg-white dark:bg-[#151f2c] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
@@ -10795,7 +10643,7 @@
                             <div id="admin-view-pengaturan" class="hidden space-y-4">
                                 <!-- Header Sub-View -->
                                 <div
-                                    class="bg-white p-3.5 md:p-4 rounded-2xl shadow-sm border border-slate-100 flex items-center justify-between">
+                                    class="bg-white dark:bg-[#15202d] p-3.5 md:p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] flex items-center justify-between">
                                     <div class="flex items-center space-x-2.5">
                                         <button type="button" onclick="backFromAdminModule()"
                                             class="w-8 h-8 bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-[#1c2836] dark:hover:bg-[#253447] dark:text-slate-300 rounded-lg flex items-center justify-center transition active:scale-95 shrink-0"
@@ -10812,10 +10660,10 @@
 
                                 <!-- Formulir Pengaturan -->
                                 <section
-                                    class="bg-white p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 space-y-4">
+                                    class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
                                     <h3
-                                        class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center mb-4">
-                                        <i class="fa-solid fa-sliders text-slate-700 mr-2"></i> Tautan Profil
+                                        class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center mb-4">
+                                        <i class="fa-solid fa-sliders text-slate-700 dark:text-slate-200 mr-2"></i> Tautan Profil
                                     </h3>
                                     <form id="form-pengaturan" onsubmit="submitPengaturan(event)" class="space-y-4">
                                         <div>
@@ -10845,7 +10693,7 @@
                                                 Profil URL</label>
                                             <input type="url" id="input-link-instagram"
                                                 placeholder="https://instagram.com/..."
-                                                class="w-full text-sm bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 focus:outline-none focus:border-brand-500 focus:bg-white transition">
+                                                class="w-full text-sm bg-slate-50 border border-slate-200 dark:border-[#253447] rounded-xl px-4 py-2.5 focus:outline-none focus:border-brand-500 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition">
                                         </div>
                                         <div>
                                             <label
@@ -10853,7 +10701,7 @@
                                                 Channel URL</label>
                                             <input type="url" id="input-link-youtube"
                                                 placeholder="https://youtube.com/..."
-                                                class="w-full text-sm bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 focus:outline-none focus:border-brand-500 focus:bg-white transition">
+                                                class="w-full text-sm bg-slate-50 border border-slate-200 dark:border-[#253447] rounded-xl px-4 py-2.5 focus:outline-none focus:border-brand-500 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition">
                                         </div>
                                         <div>
                                             <label
@@ -10861,7 +10709,7 @@
                                                 Page URL</label>
                                             <input type="url" id="input-link-facebook"
                                                 placeholder="https://facebook.com/..."
-                                                class="w-full text-sm bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 focus:outline-none focus:border-brand-500 focus:bg-white transition">
+                                                class="w-full text-sm bg-slate-50 border border-slate-200 dark:border-[#253447] rounded-xl px-4 py-2.5 focus:outline-none focus:border-brand-500 focus:bg-white dark:focus:bg-[#15202d] dark:bg-[#15202d] transition">
                                         </div>
 
                                         <div class="pt-2 flex justify-end">
@@ -10872,51 +10720,13 @@
                                         </div>
                                     </form>
                                 </section>
-
-                                <!-- MANAJEMEN FOTO FASILITAS PESANTREN -->
-                                <section class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
-                                    <div class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-3">
-                                        <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
-                                            <i class="fa-solid fa-building-columns text-amber-500 mr-2"></i>
-                                            Manajemen Foto Fasilitas Pesantren
-                                        </h3>
-                                    </div>
-                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-3" src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?q=80&w=200&auto=format&fit=crop" alt="Ruang Kelas & Lab Digital" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Ruang Kelas & Lab Digital</p>
-                                                    <p id="admin-fasilitas-status-3" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 3)">
-                                            </label>
-                                        </div>
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-4" src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=200&auto=format&fit=crop" alt="Poskestren & Dapur Gizi" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Poskestren & Dapur Gizi</p>
-                                                    <p id="admin-fasilitas-status-4" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 4)">
-                                            </label>
-                                        </div>
-                                    </div>
-                                </section>
                             </div>
 
                             <!-- ================= VIEW 7: PROFIL LEMBAGA ================= -->
                             <div id="admin-view-profil-lembaga" class="hidden space-y-4">
                                 <!-- Header Sub-View -->
                                 <div
-                                    class="bg-white p-3.5 md:p-4 rounded-2xl shadow-sm border border-slate-100 flex items-center justify-between">
+                                    class="bg-white dark:bg-[#15202d] p-3.5 md:p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] flex items-center justify-between">
                                     <div class="flex items-center space-x-2.5">
                                         <button type="button" onclick="backFromAdminModule()"
                                             class="w-8 h-8 bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-[#1c2836] dark:hover:bg-[#253447] dark:text-slate-300 rounded-lg flex items-center justify-center transition active:scale-95 shrink-0"
@@ -10932,34 +10742,34 @@
                                 </div>
 
                                 <!-- Formulir Profil Lembaga -->
-                                <section class="bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-slate-100">
+                                <section class="bg-white dark:bg-[#15202d] p-5 md:p-6 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447]">
                                     <form id="form-profil-lembaga"
                                         onsubmit="event.preventDefault(); saveAdminProfilLembaga();" class="space-y-6">
 
                                         <!-- Identitas & Nama Pesantren -->
                                         <div class="space-y-2">
                                             <label
-                                                class="block text-xs font-bold text-slate-700 uppercase tracking-wider">
+                                                class="block text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider">
                                                 Identitas &amp; Nama Pesantren
                                             </label>
-                                            <p class="text-[10px] text-slate-500 leading-relaxed mb-2">Nama resmi pondok
+                                            <p class="text-[10px] text-slate-500 dark:text-slate-400 leading-relaxed mb-2">Nama resmi pondok
                                                 pesantren yang tampil pada kartu utama halaman Profil Pesantren.</p>
-                                            <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                            <div class="bg-slate-50 dark:bg-[#1c2836] p-4 rounded-xl border border-slate-200 dark:border-[#253447]">
                                                 <div class="space-y-1">
-                                                    <label class="block text-[11px] font-bold text-slate-600">
+                                                    <label class="block text-[11px] font-bold text-slate-600 dark:text-slate-400">
                                                         Nama Resmi Pesantren
                                                     </label>
                                                     <input type="text" id="input-profil-nama-pesantren"
-                                                        class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm font-bold text-slate-800 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
+                                                        class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 dark:border-[#253447] text-sm font-bold text-slate-800 dark:text-slate-100 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
                                                         placeholder="Contoh: Pondok Pesantren Roudlotul Mubarokah">
                                                 </div>
                                                 <div class="space-y-1 mt-3">
-                                                    <label class="block text-[11px] font-bold text-slate-600">
+                                                    <label class="block text-[11px] font-bold text-slate-600 dark:text-slate-400">
                                                         Alamat Lengkap Pesantren (Kop Kuitansi, Nota &amp; Laporan
                                                         Resmi)
                                                     </label>
                                                     <input type="text" id="input-profil-alamat-pesantren"
-                                                        class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm text-slate-800 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
+                                                        class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 dark:border-[#253447] text-sm text-slate-800 dark:text-slate-100 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
                                                         placeholder="Contoh: Rimbukidul, Karangawen, Demak, Jawa Tengah">
                                                     <span class="text-[10px] text-slate-400 block">Alamat ini otomatis
                                                         dicetak pada Kop Kuitansi Pembayaran, Bukti Transaksi Kasir, dan
@@ -10968,75 +10778,75 @@
                                             </div>
                                         </div>
 
-                                        <hr class="border-slate-100">
+                                        <hr class="border-slate-100 dark:border-[#253447]">
 
                                         <!-- Informasi Tahun & Tanggal Berdiri -->
                                         <div class="space-y-2">
                                             <label
-                                                class="block text-xs font-bold text-slate-700 uppercase tracking-wider">
+                                                class="block text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider">
                                                 Informasi Pendirian Lembaga
                                             </label>
-                                            <p class="text-[10px] text-slate-500 leading-relaxed mb-2">Tahun dan
+                                            <p class="text-[10px] text-slate-500 dark:text-slate-400 leading-relaxed mb-2">Tahun dan
                                                 tanggal/keterangan berdirinya pesantren yang tampil di halaman Sejarah.
                                             </p>
                                             <div
-                                                class="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                                                class="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 dark:bg-[#1c2836] p-4 rounded-xl border border-slate-200 dark:border-[#253447]">
                                                 <div class="space-y-1">
-                                                    <label class="block text-[11px] font-bold text-slate-600">
+                                                    <label class="block text-[11px] font-bold text-slate-600 dark:text-slate-400">
                                                         Tahun Berdiri
                                                     </label>
                                                     <input type="text" id="input-profil-tahun-berdiri"
-                                                        class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm font-bold text-slate-800 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
+                                                        class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 dark:border-[#253447] text-sm font-bold text-slate-800 dark:text-slate-100 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
                                                         placeholder="Contoh: 1983">
                                                 </div>
                                                 <div class="space-y-1">
-                                                    <label class="block text-[11px] font-bold text-slate-600">
+                                                    <label class="block text-[11px] font-bold text-slate-600 dark:text-slate-400">
                                                         Tanggal / Keterangan Berdiri
                                                     </label>
                                                     <input type="text" id="input-profil-tanggal-berdiri"
-                                                        class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm text-slate-800 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
+                                                        class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 dark:border-[#253447] text-sm text-slate-800 dark:text-slate-100 outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/10"
                                                         placeholder="Contoh: 12 Desember 1983">
                                                 </div>
                                             </div>
                                         </div>
 
-                                        <hr class="border-slate-100">
+                                        <hr class="border-slate-100 dark:border-[#253447]">
 
                                         <!-- Sejarah -->
                                         <div class="space-y-2">
                                             <label
-                                                class="block text-xs font-bold text-slate-700 uppercase tracking-wider">
+                                                class="block text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider">
                                                 Sejarah & Perkembangan
                                             </label>
-                                            <p class="text-[10px] text-slate-500 leading-relaxed mb-2">Gunakan Enter
+                                            <p class="text-[10px] text-slate-500 dark:text-slate-400 leading-relaxed mb-2">Gunakan Enter
                                                 untuk membuat paragraf baru.</p>
                                             <textarea id="input-profil-sejarah" rows="6"
-                                                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 text-sm transition outline-none resize-y"
+                                                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-[#253447] focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 text-sm transition outline-none resize-y"
                                                 placeholder="Tuliskan sejarah pesantren..."></textarea>
                                         </div>
 
-                                        <hr class="border-slate-100">
+                                        <hr class="border-slate-100 dark:border-[#253447]">
 
                                         <!-- Visi Misi -->
                                         <div class="space-y-2">
                                             <label
-                                                class="block text-xs font-bold text-slate-700 uppercase tracking-wider">
+                                                class="block text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider">
                                                 Visi, Misi, & Tujuan
                                             </label>
-                                            <p class="text-[10px] text-slate-500 leading-relaxed mb-2">Tuliskan dengan
+                                            <p class="text-[10px] text-slate-500 dark:text-slate-400 leading-relaxed mb-2">Tuliskan dengan
                                                 format list jika diperlukan.</p>
                                             <textarea id="input-profil-visimisi" rows="6"
-                                                class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 text-sm transition outline-none resize-y"
+                                                class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-[#253447] focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 text-sm transition outline-none resize-y"
                                                 placeholder="Tuliskan visi & misi pesantren..."></textarea>
                                         </div>
 
-                                        <hr class="border-slate-100">
+                                        <hr class="border-slate-100 dark:border-[#253447]">
 
                                         <!-- Struktur Kepengurusan -->
                                         <div class="space-y-4">
                                             <div class="flex items-center justify-between">
                                                 <label
-                                                    class="block text-xs font-bold text-slate-700 uppercase tracking-wider">
+                                                    class="block text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider">
                                                     Struktur Kepengurusan
                                                 </label>
                                                 <button type="button" onclick="addPengurusField()"
@@ -11044,7 +10854,7 @@
                                                     <i class="fa-solid fa-plus"></i> Tambah Pengurus
                                                 </button>
                                             </div>
-                                            <p class="text-[10px] text-slate-500 leading-relaxed">
+                                            <p class="text-[10px] text-slate-500 dark:text-slate-400 leading-relaxed">
                                                 Foto disarankan berbentuk kotak (rasio 1:1) agar terlihat rapi.
                                             </p>
 
@@ -17475,44 +17285,6 @@
                                     </form>
                                 </section>
 
-                                <!-- MANAJEMEN FOTO FASILITAS PESANTREN -->
-                                <section class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
-                                    <div class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-3">
-                                        <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
-                                            <i class="fa-solid fa-building-columns text-amber-500 mr-2"></i>
-                                            Manajemen Foto Fasilitas Pesantren
-                                        </h3>
-                                    </div>
-                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-3" src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?q=80&w=200&auto=format&fit=crop" alt="Ruang Kelas & Lab Digital" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Ruang Kelas & Lab Digital</p>
-                                                    <p id="admin-fasilitas-status-3" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 3)">
-                                            </label>
-                                        </div>
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-4" src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=200&auto=format&fit=crop" alt="Poskestren & Dapur Gizi" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Poskestren & Dapur Gizi</p>
-                                                    <p id="admin-fasilitas-status-4" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 4)">
-                                            </label>
-                                        </div>
-                                    </div>
-                                </section>
-
                                 <!-- DAFTAR UNIT KEGIATAN -->
                                 <section
                                     class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-3 animate-fade-in-up stagger-7">
@@ -18374,44 +18146,6 @@
                                             </button>
                                         </div>
                                     </form>
-                                </section>
-
-                                <!-- MANAJEMEN FOTO FASILITAS PESANTREN -->
-                                <section class="bg-white dark:bg-[#15202d] p-4 md:p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-[#253447] space-y-4">
-                                    <div class="flex justify-between items-center border-b border-slate-100 dark:border-[#253447] pb-3">
-                                        <h3 class="text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider flex items-center">
-                                            <i class="fa-solid fa-building-columns text-amber-500 mr-2"></i>
-                                            Manajemen Foto Fasilitas Pesantren
-                                        </h3>
-                                    </div>
-                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-3" src="https://images.unsplash.com/photo-1584286595398-a59f21d313f5?q=80&w=200&auto=format&fit=crop" alt="Ruang Kelas & Lab Digital" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Ruang Kelas & Lab Digital</p>
-                                                    <p id="admin-fasilitas-status-3" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 3)">
-                                            </label>
-                                        </div>
-                                        <div class="p-3 rounded-xl border border-slate-200 dark:border-[#253447] bg-slate-50 dark:bg-[#1c2836] flex items-center justify-between gap-3">
-                                            <div class="flex items-center gap-3 min-w-0">
-                                                <img id="admin-fasilitas-preview-4" src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=200&auto=format&fit=crop" alt="Poskestren & Dapur Gizi" class="w-14 h-14 rounded-lg object-cover shrink-0 border border-slate-200 dark:border-[#253447]">
-                                                <div class="min-w-0">
-                                                    <p class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">Poskestren & Dapur Gizi</p>
-                                                    <p id="admin-fasilitas-status-4" class="text-[11px] text-slate-500 dark:text-slate-400">Foto saat ini</p>
-                                                </div>
-                                            </div>
-                                            <label class="px-3 py-2 bg-teal-600 hover:bg-teal-700 text-white rounded-lg text-[11px] font-bold cursor-pointer shrink-0 transition">
-                                                <i class="fa-solid fa-upload mr-1"></i> Upload
-                                                <input type="file" accept="image/*" class="hidden" onchange="uploadFasilitasFoto(event, 4)">
-                                            </label>
-                                        </div>
-                                    </div>
                                 </section>
 
                                 <!-- DAFTAR NOTIFIKASI TERSIMPAN -->

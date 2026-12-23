@@ -5,6 +5,8 @@ module.exports = {
   darkMode: 'class',
   content: [
     "./*.html",
+    "./admin/**/*.html",
+    "./app/**/*.html",
     "./legacy/**/*.html",
     "./js/**/*.js"
   ],
